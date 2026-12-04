@@ -7,10 +7,10 @@ import { StoryProgress } from "@/components/story-progress";
 import { Reveal, HoverReveal } from "@/components/reveal";
 import { TimelineScrubber } from "@/components/timeline-scrubber";
 import { Button } from "@/components/ui/button";
-import { getDictionary, isLocale, type Locale } from "@/lib/i18n";
-
-const LINKEDIN = "https://www.linkedin.com/in/caikescampana/";
-const EMAIL = "mailto:caike.campana2@gmail.com";
+import { EnglishHome } from "@/components/en/home";
+import { enMetadata, ptAlternates } from "@/lib/metadata";
+import { en, getDictionary, isLocale, type Locale } from "@/lib/i18n";
+import { EMAIL, LINKEDIN } from "@/lib/sources";
 
 export async function generateMetadata({
   params,
@@ -19,6 +19,7 @@ export async function generateMetadata({
 }) {
   const { locale: raw } = await params;
   if (!isLocale(raw)) return {};
+  if (raw === "en") return enMetadata("/en/", en.meta.home);
   const dict = getDictionary(raw);
   return {
     title: dict.meta.title,
@@ -26,12 +27,10 @@ export async function generateMetadata({
     openGraph: {
       title: dict.meta.ogTitle,
       description: dict.meta.description,
-      locale: raw === "pt" ? "pt_BR" : "en_US",
+      locale: "pt_BR",
       images: ["/photos/avatar-og.jpg"],
     },
-    alternates: {
-      languages: { en: "/en", pt: "/pt" },
-    },
+    alternates: ptAlternates("/"),
   };
 }
 
@@ -72,13 +71,14 @@ export default async function HomePage({
   const { locale: raw } = await params;
   if (!isLocale(raw)) notFound();
   const locale = raw as Locale;
+  if (locale === "en") return <EnglishHome />;
   const dict = getDictionary(locale);
   const prefix = `/${locale}`;
   const story = dict.story;
 
   return (
     <>
-      <SiteHeader locale={locale} dict={dict} pathWithoutLocale="/" />
+      <SiteHeader locale={locale} nav={dict.nav} pathWithoutLocale="/" />
       <StoryProgress labels={story.chapters} />
 
       <main id="main">
