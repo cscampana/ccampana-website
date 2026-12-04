@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useId, useRef, useState } from "react";
 import type { Locale } from "@/lib/i18n";
-import type { Dictionary } from "@/lib/i18n";
 import {
   featuredIndex,
   formatDisplayDate,
@@ -16,13 +15,27 @@ import { cn } from "@/lib/utils";
 
 const phases: Phase[] = ["ballot", "vote", "day", "canvass"];
 
+export type TimelineLabels = {
+  phases: Record<Phase, string>;
+  publicLabel: string;
+  aidLabel: string;
+  scrubberHint: string;
+  play: string;
+  pause: string;
+  heading?: string;
+  sliderLabel?: string;
+  phasesLabel?: string;
+  prevLabel?: string;
+  nextLabel?: string;
+};
+
 export function TimelineScrubber({
   locale,
   dict,
   compact = false,
 }: {
   locale: Locale;
-  dict: Dictionary["caseStudy"];
+  dict: TimelineLabels;
   compact?: boolean;
 }) {
   const [index, setIndex] = useState(
@@ -94,16 +107,26 @@ export function TimelineScrubber({
   }, [nudge]);
 
   const progress = index / Math.max(1, timelineNodes.length - 1);
+  const DateHeading = dict.heading ? "h3" : "h2";
+  const FieldHeading = dict.heading ? "h4" : "h3";
+  const announcement = `${formatOffset(node.offset)} · ${formatDisplayDate(node.date, locale)} · ${dict.phases[node.phase]}`;
 
   return (
     <div
       ref={panelRef}
       tabIndex={0}
       className="space-y-8 outline-none focus-visible:ring-2 focus-visible:ring-ring"
-      aria-labelledby={labelId}
+      {...(dict.heading
+        ? { role: "group", "aria-label": dict.heading, "aria-describedby": labelId }
+        : { "aria-labelledby": labelId })}
     >
+      {dict.heading ? (
+        <p className="sr-only" role="status" aria-live="polite">
+          {announcement}
+        </p>
+      ) : null}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap gap-2" role="tablist" aria-label="Phases">
+        <div className="flex flex-wrap gap-2" role="tablist" aria-label={dict.phasesLabel ?? "Phases"}>
           {phases.map((phase) => (
             <button
               key={phase}
@@ -132,10 +155,22 @@ export function TimelineScrubber({
           >
             {playing ? dict.pause : dict.play}
           </Button>
-          <Button type="button" size="sm" variant="ghost" onClick={() => nudge(-1)}>
+          <Button
+            type="button"
+            size="sm"
+            variant="ghost"
+            onClick={() => nudge(-1)}
+            aria-label={dict.prevLabel}
+          >
             ←
           </Button>
-          <Button type="button" size="sm" variant="ghost" onClick={() => nudge(1)}>
+          <Button
+            type="button"
+            size="sm"
+            variant="ghost"
+            onClick={() => nudge(1)}
+            aria-label={dict.nextLabel}
+          >
             →
           </Button>
         </div>
@@ -155,9 +190,9 @@ export function TimelineScrubber({
             <p className="font-mono text-sm text-accent">
               {formatOffset(node.offset)}
             </p>
-            <h2 className="font-display text-2xl text-foreground md:text-3xl">
+            <DateHeading className="font-display text-2xl text-foreground md:text-3xl">
               {formatDisplayDate(node.date, locale)}
-            </h2>
+            </DateHeading>
           </div>
           {node.featured ? (
             <Badge variant="primary">Election Day</Badge>
@@ -167,7 +202,7 @@ export function TimelineScrubber({
         </div>
 
         <label className="sr-only" htmlFor="election-scrubber">
-          Election timeline position
+          {dict.sliderLabel ?? "Election timeline position"}
         </label>
         <input
           id="election-scrubber"
@@ -205,17 +240,17 @@ export function TimelineScrubber({
           )}
         >
           <section>
-            <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
+            <FieldHeading className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
               {dict.publicLabel}
-            </h3>
+            </FieldHeading>
             <p className="text-base leading-relaxed text-foreground/95">
               {node.public[locale]}
             </p>
           </section>
           <section>
-            <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-primary">
+            <FieldHeading className="mb-2 text-xs font-semibold uppercase tracking-wider text-primary">
               {dict.aidLabel}
-            </h3>
+            </FieldHeading>
             <p className="text-base leading-relaxed text-foreground/95">
               {node.aid[locale]}
             </p>

@@ -40,6 +40,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
+      <head>
+        <noscript>
+          <style>{".reveal-item{opacity:1!important;transform:none!important}"}</style>
+        </noscript>
+      </head>
       <body
         className={`${display.variable} ${sans.variable} ${mono.variable} font-sans`}
       >

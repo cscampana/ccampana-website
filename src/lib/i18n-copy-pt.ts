@@ -1,6 +1,4 @@
-import type { en } from "./i18n-copy-en";
-
-export const pt: typeof en = {
+export const pt = {
   meta: {
     title: "Caike Campana — Business Systems Analyst para software eleitoral · Provista / ViBE",
     description:
