@@ -20,11 +20,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-07-06",
     phase: "ballot",
     public: {
-      en: "Notice-of-election / calendar lock-in window for jurisdictions (CA practice).",
+      en: "A planning checkpoint 120 days before Election Day.",
       pt: "Janela de aviso de eleição / travamento do calendário para jurisdições (prática da CA).",
     },
     aid: {
-      en: "Pre-cycle readiness: validate ViBE configuration against the published calendar; surface requirement gaps before filing opens.",
+      en: "I checked ViBE’s setup against the published calendar and flagged gaps to review before candidate filing.",
       pt: "Prontidão pré-ciclo: validar a configuração da ViBE contra o calendário publicado; expor lacunas de requisitos antes da abertura do filing.",
     },
   },
@@ -34,11 +34,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-07-13",
     phase: "ballot",
     public: {
-      en: "Nevada County: Declaration of Candidacy & nomination filing opens (through E-88 / Aug 7).",
+      en: "Regular candidate filing opens in Nevada County and runs through August 7.",
       pt: "Nevada County: abre o período de Declaration of Candidacy e nomination (até E-88 / 7 de ago).",
     },
     aid: {
-      en: "Domain support on candidates / petitions paths; clarify acceptance criteria for filing edge cases with county + engineering.",
+      en: "I clarified requirements for candidate filing and petition workflows with county staff and engineering.",
       pt: "Suporte de domínio em candidatos / petitions; esclarecer critérios de aceite para casos-limite com o condado e a engenharia.",
     },
   },
@@ -48,11 +48,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-08-07",
     phase: "ballot",
     public: {
-      en: "Close of regular nomination / candidacy filing; SOQ and Form 700 deadlines (Nevada County handbook).",
+      en: "Regular candidate filing closes. The county’s candidate calendar also lists this deadline for optional statements of qualifications and applicable Form 700 filings.",
       pt: "Fechamento do filing regular de nomination/candidatura; prazos de SOQ e Form 700 (handbook do condado).",
     },
     aid: {
-      en: "Stabilize end-of-filing workflows; keep use cases aligned with what counties actually filed.",
+      en: "I reviewed end-of-filing scenarios against what county staff needed to do.",
       pt: "Estabilizar fluxos de fim de filing; manter casos de uso alinhados ao que os municípios realmente protocolaram.",
     },
   },
@@ -62,11 +62,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-08-08",
     phase: "ballot",
     public: {
-      en: "Nomination extension window (if incumbent fails to file) through Aug 12.",
+      en: "Where the incumbent fails to file and qualify, the county’s nomination extension runs through August 12.",
       pt: "Janela de extensão de nomination (se o incumbente não protocolar) até 12 de ago.",
     },
     aid: {
-      en: "Standby for rare extension-path branches; keep AC accurate for uncommon flows.",
+      en: "I reviewed how the software should handle a filing extension.",
       pt: "Plantão para ramos raros de extensão; manter AC precisos para fluxos incomuns.",
     },
   },
@@ -76,11 +76,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-08-13",
     phase: "ballot",
     public: {
-      en: "Random alphabet draw for ballot name order (CA SOS / county).",
+      en: "A randomized alphabet draw sets the order of candidates’ names on the ballot.",
       pt: "Sorteio do alfabeto para ordem dos nomes na cédula (SOS CA / condado).",
     },
     aid: {
-      en: "Support ballot-order / candidate-display readiness as needed.",
+      en: "I provided support on ballot order and candidate display as needed.",
       pt: "Apoiar prontidão de ordem na cédula / exibição de candidatos conforme necessário.",
     },
   },
@@ -90,11 +90,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-09-07",
     phase: "ballot",
     public: {
-      en: "Write-in candidate filing period begins (through E-14 / Oct 20).",
+      en: "The write-in filing period opens and runs through October 20.",
       pt: "Início do período de write-in candidates (até E-14 / 20 de out).",
     },
     aid: {
-      en: "Write-in path checks; keep SME notes current for ballot & candidate modules.",
+      en: "I checked the write-in candidate workflow and updated notes for the ballot and candidate modules.",
       pt: "Checagens do fluxo write-in; manter notas de SME atualizadas para módulos de cédula e candidatos.",
     },
   },
@@ -104,11 +104,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-09-19",
     phase: "ballot",
     public: {
-      en: "Military & overseas ballots must be transmitted (MOVE Act / CA SOS).",
+      en: "Deadline to send ballots and materials to eligible military and overseas voters who requested them by this date.",
       pt: "Cédulas militares e no exterior devem ser enviadas (MOVE Act / SOS CA).",
     },
     aid: {
-      en: "Balloting-materials readiness; triage issues that would block overseas packet workflows.",
+      en: "I helped review ballot-material readiness and triage issues with overseas ballot packets.",
       pt: "Prontidão de materiais de votação; priorizar problemas que bloquearariam pacotes no exterior.",
     },
   },
@@ -118,11 +118,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-09-24",
     phase: "ballot",
     public: {
-      en: "State & County Voter Information Guides mailing; 1st pre-election campaign statements.",
+      en: "The voter information guide mailing window opens. The county candidate calendar also lists the first pre-election campaign statement deadline.",
       pt: "Envio dos Voter Information Guides estadual e do condado; 1ª prestação pré-eleitoral.",
     },
     aid: {
-      en: "Cross-check EMS readiness against guide/mail milestones; clear impediments for county staff.",
+      en: "I checked the software’s readiness against the county’s mailing schedule.",
       pt: "Conferir prontidão do EMS com marcos de guia/correio; remover impedimentos para a equipe do condado.",
     },
   },
@@ -132,11 +132,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-10-05",
     phase: "vote",
     public: {
-      en: "VBM ballots mail to all active voters; early voting / drop boxes; VBM processing may begin (no results until 8pm Election Day).",
+      en: "Counties begin mailing vote-by-mail ballots by this date, and early voting starts.",
       pt: "Envio de cédulas VBM a todos os eleitores ativos; early voting / drop boxes; processamento VBM pode começar (sem resultados até 20h no Dia da Eleição).",
     },
     aid: {
-      en: "Ballot issuance & VBM processing support; stabilize requirements around signature/envelope flows without exposing internals.",
+      en: "I supported ballot issuance and vote-by-mail processing, including questions about signatures and return envelopes.",
       pt: "Suporte a emissão de cédulas e processamento VBM; estabilizar requisitos de assinatura/envelope sem expor detalhes internos.",
     },
   },
@@ -146,11 +146,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-10-19",
     phase: "vote",
     public: {
-      en: "State voter registration deadline for this election.",
+      en: "Regular voter registration closes.",
       pt: "Prazo estadual de registro de eleitores para esta eleição.",
     },
     aid: {
-      en: "Registration-cutoff readiness; prepare for surge into Conditional Voter Registration.",
+      en: "I helped prepare the registration workflows for the switch to same-day registration.",
       pt: "Prontidão para o corte de registro; preparar o pico de Conditional Voter Registration.",
     },
   },
@@ -160,11 +160,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-10-20",
     phase: "vote",
     public: {
-      en: "Conditional Voter Registration period begins (register + vote provisionally through Election Day).",
+      en: "Same-day registration begins. Eligible voters can register conditionally and cast a provisional ballot through Election Day.",
       pt: "Inicia o período de Conditional Voter Registration (registrar + votar provisoriamente até o Dia da Eleição).",
     },
     aid: {
-      en: "Lean on SME depth in provisional & CVR ballots; help interpret edge cases so vote centers stay unblocked.",
+      en: "I helped staff work through less common cases involving provisional ballots and conditional voter registration.",
       pt: "Usar profundidade de SME em cédulas provisionais e CVR; ajudar a interpretar casos-limite para não travar vote centers.",
     },
   },
@@ -174,11 +174,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-10-24",
     phase: "vote",
     public: {
-      en: "11-day vote centers open (Voter’s Choice Act).",
+      en: "Nevada County’s 11-day vote centers open.",
       pt: "Abrem os vote centers de 11 dias (Voter’s Choice Act).",
     },
     aid: {
-      en: "Heightened triage as vote centers hit live EMS; clear SCRUM impediments fast.",
+      en: "I helped triage questions and issues as vote center staff began using ViBE for in-person voting.",
       pt: "Triagem intensificada com vote centers no EMS ao vivo; limpar impedimentos SCRUM rápido.",
     },
   },
@@ -188,11 +188,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-10-27",
     phase: "vote",
     public: {
-      en: "Last day for officials to mail VBM / replacement ballots.",
+      en: "The county’s scheduled ballot mailing period ends.",
       pt: "Último dia para o envio oficial de cédulas VBM / reposição.",
     },
     aid: {
-      en: "Support replacement-ballot and late-mail paths; keep “no voter left behind” workflows sharp.",
+      en: "I supported replacement ballot requests and questions about when mail ballots could still be issued.",
       pt: "Apoiar cédulas de reposição e correio tardio; manter fluxos para não deixar eleitor para trás.",
     },
   },
@@ -202,11 +202,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-10-31",
     phase: "vote",
     public: {
-      en: "4-day vote centers open.",
+      en: "Nevada County’s four-day vote centers open.",
       pt: "Abrem os vote centers de 4 dias.",
     },
     aid: {
-      en: "Pre–Election Day war-room posture: prioritize severity, document decisions, keep AC crisp.",
+      en: "I helped prioritize issues by severity and documented decisions before Election Day.",
       pt: "Postura de sala de guerra pré–Dia da Eleição: priorizar severidade, documentar decisões, manter AC afiados.",
     },
   },
@@ -217,11 +217,11 @@ export const timelineNodes: TimelineNode[] = [
     phase: "day",
     featured: true,
     public: {
-      en: "Election Day — vote centers 7am–8pm; semifinal reporting begins at 8pm.",
+      en: "Vote centers are open from 7 a.m. to 8 p.m. Results reporting begins at 8 p.m.",
       pt: "Dia da Eleição — vote centers 7h–20h; relatório semifinal começa às 20h.",
     },
     aid: {
-      en: "Critical Election Day support — real-time BSA aid within Provista Software Corp. so county operations stay unblocked (operational details confidential).",
+      en: "I provided Election Day support to county staff and coordinated urgent software issues with engineering.",
       pt: "Suporte crítico no Dia da Eleição — ajuda de BSA em tempo real dentro da Provista Software Corp. para manter a operação do condado desimpedida (detalhes operacionais confidenciais).",
     },
   },
@@ -231,11 +231,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-11-05",
     phase: "canvass",
     public: {
-      en: "Official canvass period begins (through E+30 / Dec 3): provisional/CVR verification, signature cures, 1% manual tally.",
+      en: "Nevada County’s scheduled canvass period begins. This is when the county verifies and completes the official count.",
       pt: "Inicia o canvass oficial (até E+30 / 3 de dez): verificação provisional/CVR, cures de assinatura, tally manual de 1%.",
     },
     aid: {
-      en: "Post-day support on provisional/CVR and canvass-related workflows; same SME domains, calmer tempo.",
+      en: "I supported ViBE workflows for provisional ballots, same-day registration, and the canvass.",
       pt: "Suporte pós-dia em fluxos provisional/CVR e canvass; mesmos domínios de SME, ritmo mais calmo.",
     },
   },
@@ -245,11 +245,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-11-10",
     phase: "canvass",
     public: {
-      en: "Last day to receive VBM ballots postmarked by Election Day.",
+      en: "Last day for counties to receive mailed ballots postmarked on or before Election Day.",
       pt: "Último dia para receber cédulas VBM com carimbo até o Dia da Eleição.",
     },
     aid: {
-      en: "Late-mail intake support; keep process rules consistent with SOS deadlines.",
+      en: "I supported questions about processing ballots received after Election Day.",
       pt: "Suporte à entrada de correio tardio; manter regras alinhadas aos prazos do SOS.",
     },
   },
@@ -259,11 +259,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-11-25",
     phase: "canvass",
     public: {
-      en: "Nevada County certifies results (county newsflash). Statutory canvass deadline remains Dec 3.",
+      en: "Nevada County certifies its election results.",
       pt: "Nevada County certifica resultados (notícia do condado). Prazo legal do canvass segue 3 de dez.",
     },
     aid: {
-      en: "Close-out support as needed; capture lessons for the next cycle’s RTM/AC without confidential numbers.",
+      en: "I was available for software closeout questions and used the cycle to identify requirements worth clarifying.",
       pt: "Suporte de encerramento conforme necessário; capturar lições para RTM/AC do próximo ciclo sem números confidenciais.",
     },
   },
@@ -273,11 +273,11 @@ export const timelineNodes: TimelineNode[] = [
     date: "2026-12-03",
     phase: "canvass",
     public: {
-      en: "Statutory last day for county elections officials to complete the canvass and certify.",
+      en: "State deadline for county elections officials to certify their results.",
       pt: "Último dia legal para o condado concluir o canvass e certificar.",
     },
     aid: {
-      en: "Cycle retrospectives into cleaner requirements for the next election calendar.",
+      en: "I carried lessons from the election into requirements for the next cycle.",
       pt: "Transformar retrospectiva do ciclo em requisitos mais limpos para o próximo calendário eleitoral.",
     },
   },

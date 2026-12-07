@@ -9,10 +9,12 @@ export function isLocale(value: string): value is Locale {
   return locales.includes(value as Locale);
 }
 
-export type Dictionary = typeof en;
+export type Dictionary = typeof pt;
+export type { EnCopy } from "./i18n-copy-en";
 
-export const dictionaries: Record<Locale, Dictionary> = { en, pt };
+export { en };
 
-export function getDictionary(locale: Locale): Dictionary {
-  return dictionaries[locale] ?? dictionaries.en;
+export function getDictionary(locale: "pt"): Dictionary {
+  void locale;
+  return pt;
 }

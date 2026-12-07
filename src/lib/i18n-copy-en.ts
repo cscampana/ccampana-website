@@ -1,501 +1,690 @@
+import { sources } from "./sources";
+
 export const en = {
   meta: {
-    title: "Caike Campana — Business Systems Analyst for election software · Provista / ViBE",
-    description:
-      "Brazilian-born, bilingual Business Systems Analyst. 4.5 years on Provista’s ViBE election software: California certification support, point of contact for Nevada and Humboldt Counties, and Nevada County’s Nov 2026 General Election.",
-    ogTitle: "Caike Campana · From Brazil to Election Day",
+    home: {
+      title: "Caike Campana | Business Systems Analyst",
+      description:
+        "Business Systems Analyst based in Las Vegas, NV, USA. At Provista, I write requirements and support testing for ViBE election software.",
+    },
+    caseStudy: {
+      title: "Nevada and Humboldt Counties · 2026 General Election | Caike Campana",
+      description:
+        "How I supported Nevada and Humboldt Counties, California, as a ViBE point of contact through the November 3, 2026 General Election.",
+    },
+    resume: {
+      title: "Caike Campana | Business Systems Analyst Résumé",
+      description:
+        "Résumé for Caike Campana, a Business Systems Analyst with experience in software requirements, user acceptance testing, and election operations.",
+    },
   },
   nav: {
-    work: "Work",
-    experience: "Experience",
-    about: "About",
-    resume: "Resume",
-    caseStudy: "Nevada County 2026",
-    story: "His story",
-  },
-  hero: {
-    greeting: "Hi, I’m Caike.",
-    eyebrow: "Provista Software Corp. · Business Systems Analyst",
-    headline: "I turn what election officials need into software they can trust.",
-    support:
-      "I’m from São Paulo, Brazil. After some time finding my direction, a Java course reignited my passion for computers, a service desk gave me my start, and an exchange program in San Diego led me to study math and computer science. For 4.5 years I’ve worked on Provista’s ViBE election platform: I supported its California certification, then became the point of contact for vote centers and election officials in Nevada and Humboldt Counties. I work in English and Portuguese, with people who can’t miss a date set by law and engineers who have to get it right.",
-    linkedin: "Say hello on LinkedIn",
-    email: "Email me",
-    portraitAlt: "Caike Campana smiling, with a city skyline behind him",
-    portraitChip: "Bilingual EN / PT · Las Vegas, NV",
-    viewCase: "Enter the climax",
-    scrollStory: "Scroll the story",
-    storyHint: "Brazil → San Diego → Provista → Nevada & Humboldt",
-    proof: [
-      { value: "4.5 yrs", label: "on ViBE at Provista Software Corp." },
-      { value: "Oct 2024", label: "California Secretary of State certification of ViBE — supported through every phase as BSA" },
-      { value: "54,485", label: "ballots in Nevada County’s Nov 2026 election (county-published)" },
-    ],
-  },
-  fit: {
-    eyebrow: "What I bring",
-    title: "Where I’m strongest, and the proof behind it",
-    items: [
-      {
-        title: "Elections, end to end",
-        body: "4.5 years inside election software: voter registration, petitions and candidates, ballots, vote centers, Election Day. Extensive knowledge of elections and IT management — the work where a calendar, a statute and a server all matter at once. Point of contact for vote centers and election officials in Nevada and Humboldt Counties.",
-      },
-      {
-        title: "Certification-grade requirements",
-        body: "Supported every phase of ViBE’s California certification (Oct 2024) as BSA: requirements traceability, acceptance criteria, and UAT with counties and the Secretary of State. I write requirements that a tester can prove.",
-      },
-      {
-        title: "Users first",
-        body: "I’m the person vote-center staff and election officials call. I walk real workflows with them until they hold, then write down what the users actually hit — not what the spec assumed.",
-      },
-      {
-        title: "Analytical by training",
-        body: "B.S. in Mathematics & Computer Science. SQL, Python, Tableau, and a traceability matrix across 1000+ requirements. Outcomes come from county records, never invented metrics.",
-      },
-      {
-        title: "Small teams, fast cycles",
-        body: "SCRUM-native. I coordinated a Scrum team through the ViBE certification with Nevada County, and in 2025–2026 I was the elections point of contact for critical-issue coordination with the dev team. Earlier: Startup San Diego and a RunBuggy innovation sprint where I led the team.",
-      },
-      {
-        title: "Clear in two languages",
-        body: "Bilingual EN/PT since the IBM service desk in Brazil. I write plainly enough for a county clerk to read and precisely enough for an engineer to build.",
-      },
-    ],
-    skillsLabel: "Working toolkit",
-    skills: [
-      "Requirements & traceability",
-      "Acceptance criteria",
-      "Use cases",
-      "UAT",
-      "CA SoS certification support",
-      "SCRUM",
-      "SQL",
-      "Azure DevOps",
-      "Python",
-      "Tableau",
-      "Elections knowledge",
-      "IT management",
-      "ITIL V3 2011 certified",
-      "Bilingual EN/PT",
-    ],
-  },
-  journey: {
-    eyebrow: "The journey",
-    title: "From Brazil to Election Day, in eight steps",
-    intro:
-      "I didn’t start in election software. I started by finding my direction, and the passion for computers that had been waiting underneath it, and kept choosing the harder, more useful next step. This is the path, in order, and each step is told in full below.",
-    items: [
-      {
-        when: "São Paulo · late teens",
-        title: "A spark for computers",
-        body: "After high school I took some time to work out what I wanted. A Java programming course reignited my passion for computers.",
-      },
-      {
-        when: "2014",
-        title: "A first job in tech",
-        body: "Service Desk Analyst at IBM, supporting users in English and Portuguese, and building an internal tool of my own.",
-      },
-      {
-        when: "2015",
-        title: "A mentor and a method",
-        body: "At Hewlett Packard Enterprise I shipped a Java tool to production. My manager sent me to ITIL training, where the instructor showed me what serious work done with joy looks like. I’m ITIL V3 2011 certified.",
-      },
-      {
-        when: "Then",
-        title: "A bet on another country",
-        body: "An EF English exchange program brought me to San Diego, where I learned I could start at a community college and transfer. I researched it like a project and made a plan with backups.",
-      },
-      {
-        when: "2017 — 2020",
-        title: "Math, at Mesa College",
-        body: "A.A. in Applied Mathematics with High Honors and the Dean’s List, in a new country and my second language.",
-      },
-      {
-        when: "2020 — 2022",
-        title: "UC San Diego, Class of 2022",
-        body: "B.S. in Mathematics & Computer Science and the Latinx Leadership Program, with startup programs and a machine-learning sprint on the side.",
-      },
-      {
-        when: "Jun 2022",
-        title: "Provista and ViBE",
-        body: "Business Systems Analyst on election software for California counties. I supported ViBE through its California certification in October 2024.",
-      },
-      {
-        when: "2025 →",
-        title: "Nevada and Humboldt Counties",
-        body: "Point of contact for vote centers and election officials in both counties, from Nevada County’s first election on ViBE to its Nov 2026 General Election.",
-      },
-    ],
-  },
-  story: {
-    takeawayLabel: "What it shows",
-    chapters: {
-      brazil: "Brazil",
-      ucsd: "San Diego",
-      provista: "Provista",
-      nevada: "Nevada County",
-      about: "About",
-      contact: "Contact",
-    },
-    brazil: {
-      index: "01",
-      stage: "Act I · The ordinary world",
-      title: "São Paulo — a spark and a service desk",
-      lead:
-        "I’m from São Paulo, Brazil. After high school I took some time to work out what I wanted to do. What settled it was small and specific: a Java programming course that reignited my passion for computers.",
-      paragraphs: [
-        "I didn’t know yet that it would become a career. I only knew I wanted to learn more, and now I knew what I was moving toward. That spark led to a job at IBM’s service desk and then to Hewlett Packard Enterprise, where technology fails on someone’s worst day and clear help, in the right language, is half the fix.",
-        "I learned to listen first, then build the small tool that stops the next call. At HPE my manager sent me to ITIL training, and I became ITIL V3 2011 certified. The instructor taught service management with so much pleasure that it looked like a game, and I decided that was how I wanted to work.",
-      ],
-      beats: [
-        {
-          summary: "IBM · Service Desk Analyst · 2014–2015",
-          detail:
-            "Multi-account support. I built an internal “Find the Employee” tool and facilitated in both English and Portuguese.",
-        },
-        {
-          summary: "Hewlett Packard Enterprise · Service Desk Analyst · 2015",
-          detail:
-            "Technical support for Itaú BBA, plus a production Java tool that cut downtime around temporary passwords.",
-        },
-      ],
-      takeaway:
-        "Every ticket is a user telling you where the design failed. I still read requirements that way.",
-    },
-    ucsd: {
-      index: "02",
-      stage: "Act II · Crossing the threshold",
-      title: "San Diego — from instinct to method",
-      lead:
-        "A regular EF English exchange program in San Diego showed me a route I hadn’t known about: start at a community college, then transfer to a university. I researched it like a project (reputation, outcomes, cost, a list of fallbacks) and committed.",
-      paragraphs: [
-        "I studied applied mathematics at San Diego Mesa College, graduating with High Honors and on the Dean’s List, then transferred to UC San Diego for a B.S. in Mathematics & Computer Science and the Latinx Leadership Program. Doing all of it in my second language, far from home, made me a more careful listener and a plainer writer, two habits I use every day now.",
-        "UC San Diego became home. Outside class I worked with startups: a programs internship at Startup San Diego, and a machine-learning sprint with RunBuggy at UCSD’s The Basement, where I led the team.",
-      ],
-      beats: [
-        {
-          summary: "San Diego Mesa College · A.A. Applied Mathematics · 2017–2020",
-          detail: "High Honors · Dean’s List.",
-        },
-        {
-          summary: "UC San Diego · B.S. Mathematics & Computer Science · 2020–2022",
-          detail: "Latinx Leadership Program.",
-        },
-        {
-          summary: "RunBuggy · UCSD The Basement · Innovation Sprint · 2022",
-          detail:
-            "Team lead on a machine-learning effort to improve fuel efficiency and cut emissions for vehicle transport logistics.",
-        },
-        {
-          summary: "Startup San Diego · Programs Intern · 2021–2022",
-          detail:
-            "Assessed program processes and developed a playbook from entrepreneur interviews and event data, then presented to the board.",
-        },
-      ],
-      takeaway:
-        "Math taught me to define a thing precisely. The sprints taught me to ship it with other people.",
-    },
-    provista: {
-      index: "03",
-      stage: "Act III · The ordeal",
-      title: "Provista — election software that has to pass the state’s test",
-      lead:
-        "I joined Provista in June 2022, the year I graduated, as the Business Systems Analyst standing between county election staff and the engineers, translating in both directions. The next two years were a long test.",
-      paragraphs: [
-        "ViBE is Provista’s election management platform. My work is the requirements, tests and edge cases that decide whether a county can run on it under a deadline that does not move.",
-        "In October 2024 that work met its biggest test, California certification, and I supported every phase of it, including user acceptance testing with the Secretary of State. Then came the counties, and with them a new role: I became the point of contact for vote centers and election officials in Nevada and Humboldt Counties.",
-      ],
-      beats: [
-        {
-          summary: "Point of contact · Nevada & Humboldt Counties",
-          detail:
-            "The person vote-center staff and election officials call. I walk real workflows with them until they hold under an actual election calendar, not a slide demo. What breaks goes back to engineering as a requirement. In 2025–2026 I was the elections point of contact for critical-issue coordination with the dev team.",
-        },
-        {
-          summary: "Certification · UAT with the Secretary of State",
-          detail:
-            "Supported every phase of California certification as BSA, including UAT with counties and the Secretary of State: traceable requirements and acceptance criteria that testing can be judged against. I coordinated a Scrum team through the certification with Nevada County.",
-        },
-        {
-          summary: "Requirements · AC · use cases · RTM",
-          detail:
-            "SCRUM team support; a traceability matrix across 1000+ requirements; acceptance-criteria templates that make “done” testable; use cases engineering can ship.",
-        },
-        {
-          summary: "SME · Petitions, Candidates, Ballots",
-          detail:
-            "Depth in Provisional & Conditional Voter Registration, the edge cases that can hold up a voter at a vote center when the calendar turns critical.",
-        },
-      ],
-      certification: {
-        eyebrow: "The certification run",
-        title: "Taking an election system through California certification",
-        lead:
-          "In California, the part of an election system that connects to the statewide voter registration database has to be certified by the Secretary of State. ViBE earned that certification in October 2024. I joined Provista in June 2022 and supported the effort through all of its phases as the Business Systems Analyst.",
-        arc: [
-          {
-            label: "Stakes",
-            title: "No certification, no county.",
-            body: "State regulation requires the Secretary of State to certify the election-management software counties use with the statewide voter registration system. For a product built to carry a county from registration to Election Day, that sign-off is the gate.",
-          },
-          {
-            label: "Tension",
-            title: "The test is public, specific and unforgiving.",
-            body: "Certification requires user acceptance testing with the Secretary of State and a contracted county. Interface defects must be resolved, or covered by a workaround everyone agrees to in writing, and the state’s application expects each test script to point back to the requirement it proves.",
-          },
-          {
-            label: "What I did",
-            title: "I kept the requirements traceable and the testing honest.",
-            body: "I supported every phase of certification as BSA, including UAT with the Secretary of State: requirements traceability, acceptance criteria that testing could be judged against, and real workflows walked with county users. I also coordinated a Scrum team through the certification with Nevada County.",
-          },
-          {
-            label: "Outcome",
-            title: "Certified in October 2024.",
-            body: "ViBE was certified in October 2024: Nevada County’s clerk-recorder cited Oct 17 to her board, and the Secretary of State advised all counties on Oct 31 (CCROV 24224). By the state’s list for the Nov 2026 election, Provista was the election management system for both Nevada and Humboldt Counties.",
-          },
-          {
-            label: "What it shows",
-            title: "I treat a requirement as a promise someone will test.",
-            body: "I write it so the tester, the county clerk and the engineer all read the same thing, and then I stay for the test.",
-          },
-        ],
-        note: "I supported this work as a Business Systems Analyst; I did not found or build ViBE. Operational details stay confidential.",
-        sourcesLabel: "Public record",
-        sources: [
-          {
-            label: "CA Secretary of State · CCROV 24224 (Oct 31, 2024)",
-            href: "https://www.sos.ca.gov/elections/advisories-county-elections-officials/2024-advisories-county-elections-officials/october",
-          },
-          {
-            label: "Cal. Code Regs. tit. 2, § 19066 · EMS certification",
-            href: "https://www.law.cornell.edu/regulations/california/2-CCR-19066",
-          },
-          {
-            label: "Nevada County board, Feb 25, 2025 · ViBE approval (Citizen Portal recap)",
-            href: "https://citizenportal.ai/articles/11641479/california/nevada-county/nevada-county-approves-new-cloudbased-election-management-system-from-provista-vibe",
-          },
-          {
-            label: "CA Secretary of State · voting technologies for the Nov 3, 2026 election",
-            href: "https://votingsystems.cdn.sos.ca.gov/oversight/county-vsys/vot-tech-by-counties-2026-2.pdf",
-          },
-        ],
-      },
-      clients: {
-        title: "Counties I support on ViBE",
-        intro:
-          "Within Provista Software Corp., as a Business Systems Analyst and point of contact for vote centers and election officials in Nevada and Humboldt Counties. Operational details stay confidential.",
-        items: [
-          {
-            name: "Nevada County, CA",
-            note: "On ViBE since the 2025 election. The board approved the contract on Feb 25, 2025, replacing a system dating to 1996. Its first election on ViBE was the Nov 2025 special election, followed by the June 2026 primary and the Nov 3, 2026 General Election, where I gave critical Election Day support.",
-            sourceLabel: "Public record: county board approval, Feb 25, 2025",
-            sourceHref: "https://citizenportal.ai/articles/11641479/california/nevada-county/nevada-county-approves-new-cloudbased-election-management-system-from-provista-vibe",
-          },
-          {
-            name: "Humboldt County, CA",
-            note: "The Board of Supervisors approved the ViBE agreement on Mar 24, 2026, moving the county off its previous vendor. Its first election on ViBE was the June 2, 2026 statewide primary. By the state’s list for the Nov 3, 2026 election, ViBE was its election management system.",
-            sourceLabel: "Public record: Board of Supervisors file 26-121",
-            sourceHref: "https://humboldt.legistar.com/LegislationDetail.aspx?FullText=1&GUID=BB2533F0-252D-4407-B144-2A210B2D7B67&ID=7958150",
-          },
-          {
-            name: "Merced County, CA",
-            note: "A new Provista / ViBE client, currently in implementation.",
-            sourceLabel: "",
-            sourceHref: "",
-          },
-        ],
-        photoCaption: "New York · 2024",
-      },
-      takeaway:
-        "My craft is the space between what a county needs, what the state certifies and what engineers build, and making those three the same sentence. I earned the trust to be the person counties call by staying for the test.",
-    },
-    nevada: {
-      index: "04",
-      stage: "Act IV · The return",
-      title: "The return — Nevada County, CA · Nov 3, 2026",
-      lead:
-        "A year after its first election on ViBE, Nevada County held its General Election, and I was the point of contact for its vote centers and election officials, with critical Election Day support as BSA. Scrub the public calendar from E-120 to E+30 and see how much of Election Day is decided months before it. Confidential details stay out; the dates are all public.",
-      paragraphs: [
-        "The county board approved ViBE on Feb 25, 2025. The first election on it was the Nov 4, 2025 statewide special election: 51,723 ballots, 66.32% turnout, certified on Dec 2, 2025, and the first election run by the county’s new Registrar of Voters.",
-        "Then came the June 2, 2026 primary (43,469 ballots, 57.2% turnout), and on Nov 3, 2026 the largest of the three: 54,485 ballots. Three statewide elections in twelve months, on one platform, with the same questions asked of the software and of the people around it each time.",
-      ],
-      cta: "Open full case study",
-      interact: "Drag, play, or use ← → · Home / End",
-      takeaway:
-        "Preparation is a requirement too. The work that matters most is finished before the doors open.",
-    },
-  },
-  featured: {
-    eyebrow: "Climax chapter",
-    title: "Nevada County, California — Nov 3, 2026 General Election",
-    blurb:
-      "An interactive timeline from E-120 to E+30: the public election milestones, and how I aided as a Business Systems Analyst within Provista Software Corp., including critical Election Day support on ViBE.",
-    cta: "Open timeline scrubber",
-  },
-  experience: {
-    title: "Experience",
-    items: [
-      {
-        period: "2022 — Present",
-        role: "Business Systems Analyst",
-        org: "Provista Software Corporation",
-        detail:
-          "ViBE Election Management Software. Supported every phase of ViBE’s California Secretary of State certification (Oct 2024): requirements traceability across 1000+ requirements, acceptance criteria and use cases, and UAT with counties and the Secretary of State. SCRUM team support; SME in Petitions, Candidates and Ballots (Provisional & Conditional Voter Registration). Point of contact for vote centers and election officials in Nevada County, CA and Humboldt County, CA; critical Election Day support for Nevada County’s 2026 General Election; coordinated a Scrum team through the certification with Nevada County and, in 2025–2026, was the elections point of contact for critical-issue coordination with the dev team; also supporting Merced County, CA, a new ViBE client now in implementation.",
-        tags: ["ViBE", "CA SoS certification", "SCRUM", "UAT", "Azure DevOps", "SQL"],
-      },
-      {
-        period: "2021 — 2022",
-        role: "Programs Intern",
-        org: "Startup San Diego",
-        detail:
-          "Assessed program processes and developed a playbook from entrepreneur interviews and event data; presented to the board.",
-        tags: ["Operations", "Analytics", "Asana"],
-      },
-      {
-        period: "2022",
-        role: "Innovation Sprint Participant",
-        org: "RunBuggy · UC San Diego The Basement",
-        detail:
-          "Team lead on a machine-learning effort to improve fuel efficiency and cut emissions for vehicle transport logistics.",
-        tags: ["Python", "Tableau", "ML"],
-      },
-      {
-        period: "2015",
-        role: "Service Desk Analyst",
-        org: "Hewlett Packard Enterprise",
-        detail:
-          "Technical support for Itaú BBA; production Java tool that cut downtime around temporary passwords.",
-        tags: ["Java", "Support"],
-      },
-      {
-        period: "2014 — 2015",
-        role: "Service Desk Analyst",
-        org: "IBM",
-        detail:
-          "Multi-account support; built the internal “Find the Employee” tool; bilingual EN/PT facilitation.",
-        tags: ["Java", "Bilingual"],
-      },
-    ],
-  },
-  education: {
-    title: "Education",
-    items: [
-      {
-        period: "2020 — 2022",
-        school: "UC San Diego",
-        detail: "B.S. Mathematics & Computer Science · Latinx Leadership Program",
-      },
-      {
-        period: "V3 · 2011",
-        school: "ITIL",
-        detail: "ITIL V3 2011 certified",
-      },
-      {
-        period: "2017 — 2020",
-        school: "San Diego Mesa College",
-        detail: "A.A. Applied Mathematics · High Honors · Dean’s List",
-      },
-    ],
-  },
-  about: {
-    eyebrow: "05",
-    title: "About",
-    contextLabel: "A little context",
-    context:
-      "I’m a Business Systems Analyst based in Las Vegas, born and raised in São Paulo, Brazil. For 4.5 years at Provista Software Corp. I’ve worked on ViBE, election management software for California counties. I supported its state certification, and today I’m the point of contact for vote centers and election officials in Nevada and Humboldt Counties. My job is to make what a county needs, what the state certifies and what engineers build the same thing. Elections and IT management are what I know best.",
-    historyLabel: "A little history",
-    history:
-      "I’m from São Paulo. After high school I took some time to find my direction, and a Java course reignited my passion for computers. That led to service desks at IBM and Hewlett Packard Enterprise, and to my ITIL V3 2011 certification through a manager who showed me what good service work feels like. An EF exchange program brought me to San Diego, where I studied applied math at Mesa College and then Mathematics & Computer Science at UC San Diego (Class of 2022), with startup work on the side. In those years I set two goals: to start a company of my own one day, and to help other Brazilians study abroad. I joined Provista in June 2022. Every step has been the same move: find the people who depend on the system, and make it work for them.",
-    principlesTitle: "How I work",
-    principles: [
-      {
-        title: "Start at the counter.",
-        body: "Every requirement begins with a county staffer or a voter, not with a spec.",
-      },
-      {
-        title: "Make “done” testable.",
-        body: "Acceptance criteria and traceability, so someone else can prove the work.",
-      },
-      {
-        title: "Say it plainly, in either language.",
-        body: "Clear enough for a clerk, precise enough for an engineer.",
-      },
-      {
-        title: "Prepare early. Stay for the hard day.",
-        body: "The calendar sets the pace; I plan backwards from it and I am there on Election Day.",
-      },
-    ],
-    body: "Business Systems Analyst in Las Vegas, born in São Paulo, Brazil, ITIL V3 2011 certified, with 4.5 years at Provista Software Corp. on ViBE election software, including support for every phase of its California Secretary of State certification (Oct 2024), point-of-contact work for vote centers and election officials in Nevada and Humboldt Counties, and critical Election Day support for Nevada County’s 2026 General Election. Extensive knowledge of elections and IT management. I write requirements a clerk can read and an engineer can build, and I stay for the test — bilingual (EN/PT), SCRUM-native, user-first.",
-  },
-  contact: {
-    index: "06",
-    title: "Contact",
-    body: "I came from a service desk in Brazil to election software in California, and I like working with people who care about getting the details right. If you’re building civic tech, running elections, or hiring for product or business-systems work, I’d like to hear what you’re trying to make dependable. LinkedIn is best for introductions; email for direct notes. I answer in English or Portuguese.",
-    signoff: "Make it clear. Make it testable. Make it hold on Election Day.",
-    photoCaption: "Las Vegas · 2026",
-  },
-  caseStudy: {
-    eyebrow: "Case study",
-    title: "Nevada County, CA · General Election 2026",
-    dek: "One county, one date set by law, one platform: the months of preparation behind a single Tuesday.",
-    role: "Business Systems Analyst · Provista Software Corp. · ViBE",
-    scope:
-      "Work delivered within Provista Software Corp. as a Business Systems Analyst, supporting Nevada County on the ViBE election management platform.",
-    nda: "Some operational details are omitted under client confidentiality. Public dates cite California SOS and Nevada County sources.",
-    arcTitle: "The story in five beats",
-    arc: [
-      {
-        label: "Stakes",
-        title: "One date, 76,687 registered voters, the third statewide election on ViBE.",
-        body: "Election Day is set by law and does not move. For Nevada County, Nov 3, 2026 followed the Nov 2025 special election and the June 2026 primary, and meant one elections office running voter lists, ballots, vote centers and conditional registrations on one platform.",
-      },
-      {
-        label: "Tension",
-        title: "Everything converges at once.",
-        body: "Vote-by-mail returns, in-person voting, conditional voter registration and canvass steps stack up inside a few days. A stuck workflow in that window is a voter waiting at a counter.",
-      },
-      {
-        label: "What I did",
-        title: "I was the point of contact and the analyst in the loop.",
-        body: "I was the contact for the county’s vote centers and election officials, the elections point of contact for critical-issue coordination with the dev team in 2025–2026, and I gave critical Election Day support within Provista as the Business Systems Analyst who knows the requirements behind each workflow. Months earlier, the same work was readiness: checking ViBE’s setup against the published calendar and surfacing requirement gaps before filing opened. Operational specifics stay confidential.",
-      },
-      {
-        label: "Outcome",
-        title: "Results certified on Nov 25.",
-        body: "Nevada County certified its results on Nov 25, 2026, ahead of the Dec 3 canvass deadline: 54,485 ballots cast, 71% turnout, up from 51,723 in the Nov 2025 special election. These are the county’s published numbers, not personal metrics.",
-      },
-      {
-        label: "What it shows",
-        title: "Preparation is a requirement too.",
-        body: "I plan backwards from the date that cannot move, and I stay close to the workflow when it counts. Calm Election Days are built in the months before.",
-      },
-    ],
-    outcomeTitle: "County-published outcome",
-    outcome:
-      "Nevada County certified its results on Nov 25, 2026: 54,485 ballots cast (71% of 76,687 registered voters) — 48,725 by mail, 5,333 in person, 427 conditional or provisional. Earlier ViBE elections: 51,723 ballots (Nov 2025 special) and 43,469 (June 2026 primary). Cited as county news, not as personal metrics.",
-    phases: {
-      ballot: "Ballot & candidates",
-      vote: "Vote period",
-      day: "Election Day",
-      canvass: "Canvass",
-    },
-    publicLabel: "Public milestone",
-    aidLabel: "How I aided",
-    scrubberHint:
-      "Drag the scrubber, tap phase tabs, play through nodes, or focus the panel and use arrow keys · Home / End · Space to play/pause",
-    play: "Play",
-    pause: "Pause",
-    back: "Back to story",
-  },
-  resume: {
-    title: "Resume",
-    headline:
-      "Product-minded Business Systems Analyst · 4.5 years at Provista Software Corp. · ViBE election software",
-    print: "Print / Save as PDF",
-    note: "Use your browser’s print dialog to save EN or PT PDF from this page.",
+    brand: "Caike Campana",
+    story: "My story",
+    caseStudy: "Case study",
+    resume: "Résumé",
+    contact: "Contact",
+    skip: "Skip to content",
   },
   footer: {
     rights: "Caike Campana",
     domain: "ccampana.dev",
   },
+  hero: {
+    eyebrow: "Business Systems Analyst",
+    headline: "Hi, I’m Caike Campana.",
+    location: "Based in Las Vegas, NV, USA",
+    lead: "I turn policy and day-to-day workflows into software requirements that engineers can build and testers can verify.",
+    support:
+      "At Provista, I helped prepare ViBE election software for California certification. I now work in parallel with election staff in Nevada and Humboldt Counties to clarify what the system should do, test changes, and coordinate urgent issues with engineering.",
+    primaryCta: "Read the election case study",
+    secondaryCta: "View my résumé",
+    portraitAlt: "Caike Campana smiling, with a city skyline behind him",
+    portraitChip: "English and Portuguese",
+    viewTimeline: "Explore the election timeline",
+    proof: [
+      {
+        value: "Since June 2022",
+        label: "Business Systems Analyst at Provista",
+      },
+      {
+        value: "October 2024",
+        label: "Helped ViBE earn California certification",
+      },
+      {
+        value: "54,485",
+        label: "Ballots cast in Nevada County, California’s November 2026 election, per ",
+        linkText: "county results",
+        href: sources.countyCertification,
+      },
+    ],
+  },
+  selectedWork: {
+    title: "Selected work",
+    items: [
+      {
+        tag: "Election operations · 2026",
+        title: "Supporting Nevada and Humboldt Counties’ General Election",
+        summary:
+          "I was a point of contact for both counties on Election Day and worked with engineering on urgent software issues while vote centers were open.",
+        href: "/en/work/nevada-county-2026/",
+      },
+      {
+        tag: "Requirements and testing · 2024",
+        title: "Supporting ViBE’s California certification",
+        summary:
+          "I helped link requirements to test cases and supported user acceptance testing with Nevada County and the state.",
+        href: "/en/#vibe-certification",
+      },
+    ],
+    sampleLink: "See an example of my requirements work",
+    sampleHref: "/en/work/nevada-county-2026/#requirements-sample",
+  },
+  fit: {
+    title: "How I can help",
+    items: [
+      {
+        title: "Election workflows",
+        body: "I work with county staff on voter registration, petitions, candidate filing, ballot issuance, and vote center operations.",
+      },
+      {
+        title: "Requirements and testing",
+        body: "I write acceptance criteria, link requirements to test cases, and work with users during acceptance testing. I used that approach on ViBE’s California certification.",
+      },
+      {
+        title: "Working with users",
+        body: "When someone reports an issue, I ask them to walk me through what they were doing. That gives engineering a concrete example to investigate and gives QA a scenario to test.",
+      },
+      {
+        title: "Data analysis",
+        body: "I use SQL to investigate data discrepancies and check whether a fix produced the expected results. I studied mathematics and computer science at UC San Diego.",
+      },
+      {
+        title: "Delivery and issue triage",
+        body: "I coordinated a Scrum team during ViBE’s California certification work with Nevada County. During election cycles, I work with engineering to prioritize urgent issues and keep county staff updated.",
+      },
+      {
+        title: "English and Portuguese",
+        body: "My first tech job was on a bilingual service desk. I still draw on that experience when I explain a technical issue to a client or write up what engineering needs to fix.",
+      },
+    ],
+    skillsLabel: "Skills and tools",
+    skills: [
+      "Requirements traceability",
+      "Acceptance criteria",
+      "Use cases",
+      "User acceptance testing (UAT)",
+      "State certification support",
+      "Scrum",
+      "SQL",
+      "Azure DevOps",
+      "Python",
+      "Tableau",
+      "Election operations",
+      "IT service management",
+      "ITIL v3 (2011)",
+      "English and Portuguese",
+    ],
+  },
+  journey: {
+    title: "From São Paulo to election software",
+    items: [
+      {
+        when: "São Paulo",
+        title: "My first Java course",
+        body: "After high school, a Java course got me back into computers and made me curious about working in tech.",
+      },
+      {
+        when: "2014",
+        title: "IBM service desk",
+        body: "I supported users in English and Portuguese and built an internal tool to help colleagues find employee information.",
+      },
+      {
+        when: "2015",
+        title: "Hewlett Packard Enterprise",
+        body: "I supported Itaú BBA, shipped a Java tool for temporary-password requests, and earned my ITIL certification.",
+      },
+      {
+        when: "San Diego",
+        title: "Finding a path to college",
+        body: "An English-language exchange program brought me to San Diego. I learned I could start at a community college and transfer to a university.",
+      },
+      {
+        when: "2017–2020",
+        title: "San Diego Mesa College",
+        body: "I earned an associate degree in applied mathematics, graduated with High Honors, and made the Dean’s List.",
+      },
+      {
+        when: "2020–2022",
+        title: "UC San Diego",
+        body: "I earned a bachelor’s degree in mathematics and computer science, joined the Latinx Leadership Program, and worked on startup projects.",
+      },
+      {
+        when: "2022–present",
+        title: "Provista · Nevada and Humboldt Counties",
+        body: "I joined Provista as a Business Systems Analyst in June 2022, supported the requirements and testing work behind ViBE’s October 2024 California certification, and now work with election staff and vote centers in Nevada and Humboldt Counties on requirements, testing, and urgent-issue coordination.",
+      },
+    ],
+  },
+  chapters: {
+    brazil: "Brazil",
+    ucsd: "San Diego",
+    provista: "Provista",
+    nevada: "Nevada County",
+    about: "About",
+    contact: "Contact",
+  },
+  brazil: {
+    title: "Getting started in tech in São Paulo",
+    paragraphs: [
+      "I grew up in São Paulo. After high school, a Java course reminded me how much I liked working with computers. My first tech job was at IBM’s service desk, where I helped users in English and Portuguese. Answering the same questions more than once gave me ideas for small tools that could save the next person a call.",
+      "At Hewlett Packard Enterprise, I supported Itaú BBA and put a Java tool into production to make temporary-password requests easier to handle. My manager also sent me to ITIL training. I still use what I learned there when I investigate why a support issue keeps coming back.",
+    ],
+    cards: [
+      {
+        title: "IBM · Service Desk Analyst · 2014–2015",
+        body: "Supported multiple client accounts in English and Portuguese and built an internal employee lookup tool.",
+      },
+      {
+        title: "Hewlett Packard Enterprise · Service Desk Analyst · 2015",
+        body: "Provided technical support for Itaú BBA and shipped a Java tool that shortened downtime tied to temporary passwords.",
+      },
+    ],
+  },
+  ucsd: {
+    title: "Studying math and computer science in San Diego",
+    paragraphs: [
+      "I came to San Diego on an English-language exchange program with EF. While I was there, I learned how community college transfers worked and put together a plan to study in the U.S.",
+      "I studied applied mathematics at San Diego Mesa College and transferred to UC San Diego, where I earned my bachelor’s degree in mathematics and computer science. Studying in my second language taught me to listen carefully and write more plainly. Both habits come in handy when I’m working through a requirement with a county user.",
+      "Outside class, I interned at Startup San Diego and led a team during a RunBuggy innovation sprint at The Basement, UC San Diego’s startup program.",
+    ],
+    cards: [
+      {
+        title: "San Diego Mesa College · A.A. in Applied Mathematics · 2017–2020",
+        body: "Graduated with High Honors and made the Dean’s List.",
+      },
+      {
+        title: "UC San Diego · B.S. in Mathematics and Computer Science · 2020–2022",
+        body: "Participated in the Latinx Leadership Program.",
+      },
+      {
+        title: "RunBuggy · Innovation Sprint at UC San Diego · 2022",
+        body: "Led a team exploring how machine learning could improve fuel efficiency and reduce emissions in vehicle transport.",
+      },
+      {
+        title: "Startup San Diego · Programs Intern · 2021–2022",
+        body: "Interviewed entrepreneurs, reviewed event data, and used both to write a program playbook that I presented to the board.",
+      },
+    ],
+    caption: "Geisel Library · UC San Diego, Class of 2022",
+  },
+  provista: {
+    title: "From state certification to county support at Provista",
+    paragraphs: [
+      "I joined Provista in June 2022 as a Business Systems Analyst on ViBE, its election management platform. I work with county users and engineers to turn election rules and day-to-day workflows into requirements, acceptance criteria, and tests.",
+      "I supported ViBE’s California certification through requirements and user acceptance testing. Today I’m a point of contact for election officials and vote center staff in Nevada and Humboldt Counties, California.",
+    ],
+    cards: [
+      {
+        title: "County support and issue triage",
+        body: "I walk through workflows with county staff, document what went wrong, and coordinate with engineering when an issue needs a fix. In 2025 and 2026, I was the elections point of contact for critical issues.",
+      },
+      {
+        title: "User acceptance testing",
+        body: "I helped translate certification requirements into acceptance criteria that could be tested with Nevada County and the California Secretary of State.",
+      },
+      {
+        title: "Requirements and test coverage",
+        body: "I worked with a traceability matrix covering more than 1,000 requirements and wrote use cases and acceptance criteria that engineering and QA could work from.",
+      },
+      {
+        title: "Petitions, candidate filing, and ballots",
+        body: "I help define and test how ViBE handles petitions, candidate filing, mail ballots, provisional ballots, and same-day registration.",
+      },
+    ],
+    certification: {
+      title: "ViBE’s California certification",
+      intro:
+        "ViBE connects with VoteCal, California’s statewide voter registration system. The Secretary of State certified ViBE for that use in October 2024. Nevada County sponsored the application and took part in user acceptance testing.",
+      cards: [
+        {
+          title: "What California required",
+          body: "California requires certification for the parts of a county election management system that connect to VoteCal.",
+        },
+        {
+          title: "What had to be tested",
+          body: "Testing had to cover how ViBE exchanged data with VoteCal and how county staff used the system. Nevada County and state staff participated in user acceptance testing.",
+        },
+        {
+          title: "My role",
+          body: "I coordinated the Scrum team during certification work with Nevada County, helped link requirements to test cases, and supported user acceptance testing with county and state staff.",
+        },
+        {
+          title: "Certification on October 17, 2024",
+          body: "The California Secretary of State certified ViBE for use by California counties with VoteCal and announced the approval in its October 31 advisory.",
+        },
+        {
+          title: "How I write requirements",
+          body: "I describe what the system should do in a way a county user can confirm, an engineer can build, and a tester can verify.",
+        },
+      ],
+      sourcesLabel: "Public records",
+      sources: [
+        {
+          label: "California Secretary of State certification memo (PDF)",
+          href: sources.sosMemo,
+        },
+        {
+          label: "October 2024 advisories to county elections officials",
+          href: sources.sosAdvisoriesOct2024,
+        },
+        {
+          label: "California election management system certification rule",
+          href: sources.certificationRule,
+        },
+        {
+          label: "Nevada County contract approval",
+          href: sources.nevadaContract,
+        },
+        {
+          label: "Certified voting technologies used by counties",
+          href: sources.votingTechIndex,
+        },
+        {
+          label: "California county voting technology list · Nov 2026 (PDF)",
+          href: sources.votingTechList,
+        },
+        {
+          label: "Provista ViBE product page",
+          href: sources.provistaVibe,
+        },
+      ],
+    },
+    counties: {
+      title: "Counties I support",
+      items: [
+        {
+          name: "Nevada County, California",
+          note: "The Board of Supervisors approved ViBE in February 2025. Nevada’s first election on ViBE was the November 4, 2025 special election. I supported county staff through that cycle, the June 2026 primary, and the November 2026 general election.",
+          linkLabel: "Nevada County contract approval",
+          href: sources.nevadaContract,
+        },
+        {
+          name: "Humboldt County, California",
+          note: "The Board of Supervisors approved ViBE in March 2026. I supported county election officials and vote center staff in parallel with Nevada County for the November 2026 general election, when the state listed Humboldt on ProVista.",
+          linkLabel: "Humboldt County contract approval",
+          href: sources.humboldtContract,
+        },
+        {
+          name: "Merced County, California",
+          note: "I also support the county’s implementation of ViBE.",
+          linkLabel: "",
+          href: "",
+        },
+      ],
+      photoCaption: "New York · 2024",
+    },
+  },
+  nevada: {
+    title: "Supporting Nevada and Humboldt Counties’ 2026 General Election",
+    paragraphs: [
+      "On November 3, 2026, I supported Nevada and Humboldt Counties, California, as a Provista point of contact for ViBE. In the months before Election Day, I checked software setup against published calendars and worked through requirements with election staff and engineers. When the vote centers were open, I helped triage issues and coordinate the technical response for both counties.",
+      "The Nevada County timeline below shows that county’s election milestones and the software work they called for. The parallel county timeline above places Humboldt’s General Election start beside Nevada’s longer ViBE run.",
+    ],
+    role: "Business Systems Analyst · Provista Software Corporation · ViBE",
+    cta: "Read the full case study",
+  },
+  results: {
+    title: "Certified results",
+    body: "Nevada County certified its results on November 25, 2026. The county reported 54,485 ballots cast and 71% turnout among 76,687 registered voters. The total included 48,725 vote-by-mail ballots, 5,333 in-person ballots, and 427 conditional or provisional ballots.",
+    linkLabel: "Nevada County certification announcement",
+    href: sources.countyCertification,
+    humboldtBody:
+      "Humboldt County’s official cumulative results for the same November 3, 2026 General Election report 54,808 ballots cast and 63.34% turnout among 86,533 registered voters. The Board accepted the certified canvass in December 2026.",
+    humboldtLinkLabel: "Humboldt final cumulative results (PDF)",
+    humboldtHref: sources.humboldtFinalCumulative,
+    priorLead:
+      "In Nevada County’s prior two elections on ViBE, the county reported ",
+    priorFirst: "51,723 ballots in the November 2025 special election",
+    priorFirstHref: sources.special2025,
+    priorJoin: " and ",
+    priorSecond: "43,469 in the June 2026 primary",
+    priorSecondHref: sources.primary2026,
+    priorEnd: ".",
+  },
+  about: {
+    title: "About me",
+    paragraphs: [
+      "I grew up in São Paulo, Brazil, and now live in Las Vegas, Nevada. I started out on a bilingual service desk, and I still like the part of the job where someone shows me what happens on their screen. It’s usually the fastest way to understand what needs to change.",
+      "Studying in the U.S. took a fair amount of figuring things out as I went. One thing I’d like to do is help other Brazilians find their own way to study abroad. I’m looking for teams where I can keep turning messy operational work into requirements and tests that hold up when the deadline is fixed.",
+    ],
+    principlesTitle: "How I work",
+    principles: [
+      {
+        lead: "See the workflow firsthand.",
+        body: "I ask users to show me where they get stuck and what they were trying to do.",
+      },
+      {
+        lead: "Make the expected behavior testable.",
+        body: "I write acceptance criteria that give engineering and QA a concrete way to check the change.",
+      },
+      {
+        lead: "Use the language people use at work.",
+        body: "I keep county terminology where it carries meaning and explain technical details in plain English or Portuguese.",
+      },
+      {
+        lead: "Plan from the deadline.",
+        body: "I work backward from release dates and statutory deadlines to decide what needs an early test and which issues need a response first.",
+      },
+    ],
+  },
+  contact: {
+    title: "Get in touch",
+    body: "I’d like to hear about Business Systems Analyst and Product Owner roles, especially on teams building software for complex operations. If you’re hiring, send me a note about the role and what your team is working on. I’m happy to talk in English or Portuguese.",
+    email: "Email me",
+    linkedin: "Connect on LinkedIn",
+    resume: "View my résumé",
+    photoCaption: "Las Vegas · 2026",
+  },
+  parallelCounties: {
+    title: "Two counties, one stretch of calendar",
+    intro:
+      "Nevada County had already run ViBE through two statewide elections before November 2026. Humboldt County’s Board approved ViBE in March 2026 and first appeared on ProVista for the November 3 General Election. I was a point of contact for vote centers and election officials in both counties during that cycle.",
+    nevada: {
+      name: "Nevada County",
+      summary:
+        "On ViBE since the November 4, 2025 special election. Three statewide elections in twelve months.",
+      milestones: [
+        {
+          date: "Feb 25, 2025",
+          title: "Board approved ViBE",
+          body: "Nevada County’s Board of Supervisors approved the Provista ViBE contract, replacing a legacy election management system.",
+          linkLabel: "Nevada County contract approval",
+          href: sources.nevadaContract,
+        },
+        {
+          date: "Nov 4, 2025",
+          title: "First election on ViBE",
+          stat: "51,723 ballots",
+          body: "Statewide special election. The county certified 51,723 ballots cast (66.32% of 77,986 registered). The state listed Provista ViBE as Nevada’s electronic pollbook for that election.",
+          linkLabel: "County certification announcement",
+          href: sources.special2025,
+        },
+        {
+          date: "Jun 2, 2026",
+          title: "Statewide primary on ViBE",
+          stat: "43,469 ballots",
+          body: "Nevada County reported 43,469 ballots cast in the June 2026 primary and certified results on June 25.",
+          linkLabel: "County primary results",
+          href: sources.primary2026,
+        },
+        {
+          date: "Nov 3, 2026",
+          title: "General Election",
+          stat: "54,485 ballots",
+          body: "Nevada County certified 54,485 ballots cast and 71% turnout among 76,687 registered voters on November 25, ahead of the December 3 deadline. I supported county staff in parallel with Humboldt County.",
+          linkLabel: "County certification announcement",
+          href: sources.countyCertification,
+        },
+      ],
+    },
+    humboldt: {
+      name: "Humboldt County",
+      summary:
+        "Board approved ViBE in March 2026. Humboldt’s first publicly listed ProVista election was the November 3, 2026 General Election.",
+      milestones: [
+        {
+          date: "Mar 24, 2026",
+          title: "Board approved ViBE",
+          body: "Humboldt County’s Board of Supervisors approved the Provista ViBE agreement, beginning the move from DFM and Associates. This is preparation, not a go-live claim.",
+          linkLabel: "Humboldt County contract approval",
+          href: sources.humboldtContract,
+        },
+        {
+          date: "Nov 3, 2026",
+          title: "General Election on ProVista",
+          stat: "54,808 ballots",
+          body: "For the November 3, 2026 general election, the state listed Humboldt County’s election management system as ProVista. Official cumulative results report 54,808 ballots cast (63.34% of 86,533 registered). I was a point of contact for vote centers and election officials alongside Nevada County.",
+          linkLabel: "Final cumulative results (PDF)",
+          href: sources.humboldtFinalCumulative,
+        },
+      ],
+    },
+    sourcesLabel: "Public sources",
+    sources: [
+      { label: "Nevada County contract approval", href: sources.nevadaContract },
+      { label: "Humboldt County contract approval", href: sources.humboldtContract },
+      { label: "Voting technologies list · Nov 4, 2025 special (PDF)", href: sources.votingTechList2025 },
+      { label: "Voting technologies list · Jun 2, 2026 primary (PDF)", href: sources.votingTechListPrimary2026 },
+      { label: "Voting technologies list · Nov 3, 2026 general (PDF)", href: sources.votingTechList },
+      { label: "Humboldt Nov 2026 general election page", href: sources.humboldtGeneral2026 },
+      { label: "Humboldt final cumulative results (PDF)", href: sources.humboldtFinalCumulative },
+      { label: "Humboldt certificate of results (PDF)", href: sources.humboldtCertificateOfResults },
+      { label: "Humboldt Nov 2026 general certification agenda", href: sources.humboldtGeneralCert },
+      { label: "Provista ViBE product page", href: sources.provistaVibe },
+    ],
+  },
+  timeline: {
+    heading: "2026 election timeline",
+    phases: {
+      ballot: "Candidates and ballots",
+      vote: "Voting",
+      day: "Election Day",
+      canvass: "Canvass",
+    },
+    scrubberHint:
+      "Choose a phase, drag the timeline slider, or press Play. With the timeline focused, use the arrow keys to move, Home or End to jump, and Space to play or pause.",
+    sliderLabel: "Election timeline position",
+    phasesLabel: "Timeline phases",
+    prevLabel: "Previous milestone",
+    nextLabel: "Next milestone",
+    play: "Play",
+    pause: "Pause",
+    publicLabel: "Election milestone",
+    aidLabel: "My role",
+    textToggle: "Read the full timeline as text",
+  },
+  caseStudy: {
+    back: "Back to portfolio",
+    eyebrow: "Case study",
+    title: "Supporting Nevada and Humboldt Counties’ 2026 General Election",
+    role: "Business Systems Analyst · Provista Software Corporation · ViBE",
+    note: "This case study uses public election milestones and describes my work at a high level. Client operations are confidential.",
+    lead: "I helped Nevada and Humboldt Counties, California, prepare for the November 3, 2026 General Election and was a point of contact for both counties’ election staff on Election Day.",
+    glanceTitle: "Project at a glance",
+    glance: [
+      {
+        term: "Project",
+        detail: "November 3, 2026 General Election — Nevada and Humboldt Counties, California",
+      },
+      {
+        term: "My role",
+        detail: "Business Systems Analyst at Provista and a point of contact for ViBE in both counties",
+      },
+      {
+        term: "Who I worked with",
+        detail: "Election officials and vote center staff in Nevada and Humboldt Counties, plus Provista engineers",
+      },
+      {
+        term: "Main constraint",
+        detail: "A fixed election date with filing, registration, and voting deadlines leading up to it",
+      },
+      {
+        term: "My work",
+        detail: "Reviewed ViBE setup against public calendars, flagged requirement gaps, and coordinated urgent software issues for both counties",
+      },
+      {
+        term: "County outcomes",
+        detail: "Nevada County certified 54,485 ballots; Humboldt County’s official count reports 54,808 ballots cast",
+      },
+    ],
+    sampleLink: "View the requirements sample",
+    timelineLink: "Jump to the election timeline",
+    beatsTitle: "How I supported the election",
+    beats: [
+      {
+        title: "Two counties on the same Election Day",
+        body: "Nevada County was already on its third statewide ViBE election in twelve months. Humboldt County’s Board had approved ViBE in March 2026, and the November General Election was its first publicly listed ProVista cycle. I was a point of contact for vote centers and election officials in both counties.",
+      },
+      {
+        title: "What staff needed from the software",
+        body: "As Election Day approached, staff were issuing ballots, processing mail returns, and helping voters register and vote in person. A problem with any of those workflows could interrupt work at a vote center or in the elections office.",
+      },
+      {
+        title: "My role before and during Election Day",
+        body: "Before filing opened, I reviewed ViBE’s setup against published calendars and flagged gaps in the requirements. During voting, I took questions from county officials and vote center staff in Nevada and Humboldt Counties, clarified what the software should do, and coordinated urgent issues with engineering.",
+      },
+      {
+        title: "Nevada County certified its results on November 25",
+        body: "Nevada County reported 54,485 ballots cast and certified its results ahead of the December 3 county certification deadline. Humboldt County’s official cumulative results report 54,808 ballots cast for the same statewide election.",
+      },
+      {
+        title: "How I decide what to check first",
+        body: "I start with the next statutory deadline and the task staff need to complete by then. Before candidate filing opened, that meant checking ViBE’s setup against the calendar and flagging gaps. Questions from county staff during the election help me decide which scenarios to test earlier next time.",
+      },
+    ],
+    sample: {
+      title: "Example requirement and acceptance criteria",
+      intro: "This fictional example shows how I turn a support issue into a requirement and test cases.",
+      scenarioLabel: "Scenario",
+      scenario:
+        "A staff member submits an intake form. When the save takes longer than expected, they click Submit again because they can’t tell whether the first click worked.",
+      requirementLabel: "Requirement",
+      requirement:
+        "Show that the form is saving and record a single submission for that attempt, even if the user clicks Submit several times or retries after a delay.",
+      criteriaLabel: "Acceptance criteria",
+      criteria: [
+        {
+          scenario: "Save in progress",
+          expected:
+            "Show “Saving…” and prevent additional submissions from the same form. Announce the status to assistive technology.",
+        },
+        {
+          scenario: "Save confirmed",
+          expected:
+            "Show a confirmation with the submission reference. Repeated clicks create a single record.",
+        },
+        {
+          scenario: "Save fails before anything is recorded",
+          expected:
+            "Keep the entered values, show the failure, and let the user retry.",
+        },
+        {
+          scenario: "The result is uncertain after a timeout",
+          expected:
+            "A retry checks the original attempt. If it already saved, show that confirmation. If it failed, the user can complete the submission without creating a duplicate.",
+        },
+      ],
+      whyLabel: "Why I’d test it this way",
+      why: "I’d test both a confirmed failure and a timeout. Both can look the same to the person clicking Submit. After a timeout, the system has to check whether the original attempt saved before it lets the person try again.",
+    },
+    sourcesLabel: "Sources",
+    sources: [
+      { label: "Nevada County candidate handbook (PDF)", href: sources.candidateHandbook },
+      { label: "California general election calendar", href: sources.generalElectionCalendar },
+      { label: "Voting technologies list · Nov 3, 2026 general (PDF)", href: sources.votingTechList },
+      { label: "Humboldt County contract approval", href: sources.humboldtContract },
+      { label: "Humboldt final cumulative results (PDF)", href: sources.humboldtFinalCumulative },
+      { label: "Humboldt Nov 2026 general certification agenda", href: sources.humboldtGeneralCert },
+      { label: "Provista ViBE product page", href: sources.provistaVibe },
+    ],
+    resumeLink: "View my résumé",
+  },
+  resume: {
+    back: "Back to portfolio",
+    print: "Print or save as PDF",
+    note: "Choose “Save as PDF” in your browser’s print dialog to download the résumé.",
+    name: "Caike Campana",
+    role: "Business Systems Analyst",
+    location: "Las Vegas, NV, USA",
+    languages: "English and Portuguese",
+    summaryTitle: "Summary",
+    summary:
+      "Business Systems Analyst at Provista with experience in software requirements, user acceptance testing, and production support for California county elections. Supported ViBE’s California certification and works in parallel with election officials in Nevada and Humboldt Counties and with engineers to define workflows, test changes, and resolve issues under fixed deadlines.",
+    experienceTitle: "Experience",
+    experience: [
+      {
+        period: "June 2022–Present",
+        role: "Business Systems Analyst",
+        org: "Provista Software Corporation",
+        bullets: [
+          "Coordinated a Scrum team during ViBE’s October 2024 California certification effort and supported user acceptance testing with Nevada County and the California Secretary of State.",
+          "Worked with a traceability matrix covering more than 1,000 requirements. Linked requirements to test cases and wrote acceptance criteria and use cases for engineering and QA.",
+          "Serve as a point of contact for vote center staff and election officials in Nevada and Humboldt Counties. Coordinated urgent software issues with engineering during both counties’ November 2026 General Election.",
+          "Define and test workflows for petitions, candidate filing, and ballots, including provisional ballots and conditional voter registration.",
+          "Support Merced County’s implementation of ViBE.",
+        ],
+        tags: [
+          "Requirements traceability",
+          "User acceptance testing",
+          "Scrum",
+          "Azure DevOps",
+          "SQL",
+        ],
+      },
+      {
+        period: "2021–2022",
+        role: "Programs Intern",
+        org: "Startup San Diego",
+        bullets: [
+          "Interviewed entrepreneurs, analyzed event data, and presented a program playbook based on the findings to the board.",
+        ],
+        tags: ["Program operations", "Data analysis", "Asana"],
+      },
+      {
+        period: "2022",
+        role: "Innovation Sprint Participant",
+        org: "RunBuggy at UC San Diego’s The Basement",
+        bullets: [
+          "Led a team exploring how machine learning could improve fuel efficiency and reduce emissions in vehicle transport.",
+        ],
+        tags: ["Python", "Tableau", "Machine learning"],
+      },
+      {
+        period: "2015",
+        role: "Service Desk Analyst",
+        org: "Hewlett Packard Enterprise",
+        bullets: [
+          "Provided technical support for Itaú BBA and shipped a Java tool that shortened downtime tied to temporary passwords.",
+        ],
+        tags: ["Java", "Technical support"],
+      },
+      {
+        period: "2014–2015",
+        role: "Service Desk Analyst",
+        org: "IBM",
+        bullets: [
+          "Supported multiple client accounts in English and Portuguese and built an internal employee lookup tool.",
+        ],
+        tags: ["Java", "Bilingual support"],
+      },
+    ],
+    educationTitle: "Education and certification",
+    education: [
+      {
+        period: "2020–2022",
+        school: "UC San Diego",
+        detail: "B.S. in Mathematics and Computer Science · Latinx Leadership Program",
+      },
+      {
+        period: "2017–2020",
+        school: "San Diego Mesa College",
+        detail: "A.A. in Applied Mathematics · High Honors · Dean’s List",
+      },
+      {
+        period: "2011 edition",
+        school: "ITIL",
+        detail: "ITIL v3 (2011) certification",
+      },
+    ],
+    selectedWorkTitle: "Selected work",
+    selectedWorkHeading: "Nevada and Humboldt Counties · 2026 General Election",
+    selectedWorkHref: "/en/work/nevada-county-2026/",
+    selectedWorkBody:
+      "A case study and interactive timeline showing how I supported both counties as a ViBE point of contact through the 2026 General Election.",
+    sampleLink: "View the requirements sample",
+    sampleHref: "/en/work/nevada-county-2026/#requirements-sample",
+  },
 };
+
+export type EnCopy = typeof en;
