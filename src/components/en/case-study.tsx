@@ -3,6 +3,7 @@ import { Arc } from "@/components/arc";
 import { SiteHeader } from "@/components/site-header";
 import { TimelineScrubber } from "@/components/timeline-scrubber";
 import { TimelineText } from "@/components/timeline-text";
+import { ParallelCountyTimeline } from "@/components/parallel-county-timeline";
 import { Button } from "@/components/ui/button";
 import { en } from "@/lib/i18n-copy-en";
 
@@ -144,6 +145,19 @@ export function EnglishCaseStudy() {
             </h3>
             <p className="mt-2 max-w-3xl text-foreground/90">{sample.why}</p>
           </section>
+
+          <div className="mt-16 border-t border-border pt-12">
+            <ParallelCountyTimeline
+              id="county-parallel"
+              title={c.parallelCounties.title}
+              intro={c.parallelCounties.intro}
+              nevada={c.parallelCounties.nevada}
+              humboldt={c.parallelCounties.humboldt}
+              note={c.parallelCounties.note}
+              sourcesLabel={c.parallelCounties.sourcesLabel}
+              sources={c.parallelCounties.sources}
+            />
+          </div>
 
           <section
             className="mt-14 scroll-mt-20"

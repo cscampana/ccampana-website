@@ -181,6 +181,56 @@
   animation: fade-up 0.65s ease-out 0.24s both;
 }
 
+@keyframes tagline-draw {
+  from {
+    transform: scaleX(0);
+    opacity: 0.2;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes tagline-glow {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.hero-tagline {
+  position: relative;
+}
+
+.hero-tagline::after {
+  content: "";
+  display: block;
+  width: min(11rem, 42%);
+  height: 2px;
+  margin-top: 0.85rem;
+  border-radius: 999px;
+  background: linear-gradient(
+    90deg,
+    hsl(var(--primary)),
+    hsl(var(--accent) / 0.55),
+    transparent
+  );
+  transform-origin: left center;
+  animation: tagline-draw 0.9s ease-out 0.35s both, tagline-glow 4.5s ease-in-out 1.3s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-tagline::after {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}
+
 .animate-panel-swap {
   animation: panel-swap 0.35s ease-out both;
 }

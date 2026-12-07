@@ -7,6 +7,7 @@ import { StoryProgress } from "@/components/story-progress";
 import { Reveal } from "@/components/reveal";
 import { TimelineScrubber } from "@/components/timeline-scrubber";
 import { TimelineText } from "@/components/timeline-text";
+import { ParallelCountyTimeline } from "@/components/parallel-county-timeline";
 import { Button } from "@/components/ui/button";
 import { en } from "@/lib/i18n-copy-en";
 import { EMAIL, LINKEDIN } from "@/lib/sources";
@@ -59,13 +60,13 @@ export function EnglishHome() {
               <h1 className="animate-fade-up font-display text-5xl font-bold tracking-tight text-foreground md:text-6xl lg:text-7xl">
                 {c.hero.headline}
               </h1>
-              <p className="animate-fade-up mt-4 font-mono text-xs uppercase tracking-[0.16em] text-foreground/75 md:text-sm">
-                {c.hero.location}
-              </p>
-              <p className="animate-fade-up-delay mt-5 max-w-xl text-xl font-medium leading-snug text-foreground md:text-2xl">
+              <p className="hero-tagline animate-fade-up-delay mt-5 max-w-2xl font-display text-2xl font-semibold leading-snug text-balance text-foreground md:text-3xl lg:text-[2rem] lg:leading-snug">
                 {c.hero.lead}
               </p>
-              <p className="animate-fade-up-delay-2 mt-4 max-w-xl text-base leading-relaxed text-foreground/75 md:text-lg">
+              <p className="animate-fade-up-delay mt-4 font-mono text-xs uppercase tracking-[0.16em] text-foreground/70 md:text-sm">
+                {c.hero.location}
+              </p>
+              <p className="animate-fade-up-delay-2 mt-5 max-w-xl text-base leading-relaxed text-foreground/75 md:text-lg">
                 {c.hero.support}
               </p>
               <div className="animate-fade-up-delay-2 mt-8 flex flex-wrap gap-3">
@@ -443,6 +444,19 @@ export function EnglishHome() {
                 </div>
               </div>
             </Reveal>
+
+            <div className="mt-16 border-t border-border pt-14">
+              <ParallelCountyTimeline
+                id="county-parallel"
+                title={c.parallelCounties.title}
+                intro={c.parallelCounties.intro}
+                nevada={c.parallelCounties.nevada}
+                humboldt={c.parallelCounties.humboldt}
+                note={c.parallelCounties.note}
+                sourcesLabel={c.parallelCounties.sourcesLabel}
+                sources={c.parallelCounties.sources}
+              />
+            </div>
           </div>
         </section>
 
