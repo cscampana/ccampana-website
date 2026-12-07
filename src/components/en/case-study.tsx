@@ -153,7 +153,6 @@ export function EnglishCaseStudy() {
               intro={c.parallelCounties.intro}
               nevada={c.parallelCounties.nevada}
               humboldt={c.parallelCounties.humboldt}
-              note={c.parallelCounties.note}
               sourcesLabel={c.parallelCounties.sourcesLabel}
               sources={c.parallelCounties.sources}
             />
@@ -189,6 +188,12 @@ export function EnglishCaseStudy() {
             </p>
             <p className="mt-3 text-sm">
               <ExternalLink href={r.href}>{r.linkLabel}</ExternalLink>
+            </p>
+            <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground md:text-base">
+              {r.humboldtBody}
+            </p>
+            <p className="mt-3 text-sm">
+              <ExternalLink href={r.humboldtHref}>{r.humboldtLinkLabel}</ExternalLink>
             </p>
             <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground md:text-base">
               {r.priorLead}

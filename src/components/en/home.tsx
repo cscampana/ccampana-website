@@ -452,7 +452,6 @@ export function EnglishHome() {
                 intro={c.parallelCounties.intro}
                 nevada={c.parallelCounties.nevada}
                 humboldt={c.parallelCounties.humboldt}
-                note={c.parallelCounties.note}
                 sourcesLabel={c.parallelCounties.sourcesLabel}
                 sources={c.parallelCounties.sources}
               />
@@ -510,6 +509,34 @@ export function EnglishHome() {
                 <ExternalLink href={c.results.href} className="text-sm text-accent underline-offset-4 hover:underline">
                   {c.results.linkLabel}
                 </ExternalLink>
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
+                {c.results.humboldtBody}
+              </p>
+              <p className="mt-3">
+                <ExternalLink
+                  href={c.results.humboldtHref}
+                  className="text-sm text-accent underline-offset-4 hover:underline"
+                >
+                  {c.results.humboldtLinkLabel}
+                </ExternalLink>
+              </p>
+              <p className="mt-4 text-sm leading-relaxed text-muted-foreground md:text-base">
+                {c.results.priorLead}
+                <ExternalLink
+                  href={c.results.priorFirstHref}
+                  className="text-accent underline-offset-4 hover:underline"
+                >
+                  {c.results.priorFirst}
+                </ExternalLink>
+                {c.results.priorJoin}
+                <ExternalLink
+                  href={c.results.priorSecondHref}
+                  className="text-accent underline-offset-4 hover:underline"
+                >
+                  {c.results.priorSecond}
+                </ExternalLink>
+                {c.results.priorEnd}
               </p>
             </aside>
           </div>

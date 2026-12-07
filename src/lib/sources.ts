@@ -36,6 +36,10 @@ export const sources = {
     "https://www.humboldtgov.org/3920/Statewide-General-Election-November-3-2026",
   humboldtGeneralCert:
     "https://humboldt.legistar.com/LegislationDetail.aspx?GUID=923DC04D-43C4-4126-B834-D83BF50F6EDE&ID=8342077&Options=&Search=",
+  humboldtFinalCumulative:
+    "https://humboldtgov.org/DocumentCenter/View/159618/Final-Cumulative-Results-12-3-2026-09-33-52-AM",
+  humboldtCertificateOfResults:
+    "https://humboldtgov.org/DocumentCenter/View/159616/Certifications-Nov-3-2026-General-Reporting-Official-Canvass-Results",
   sosSovPrimary2026:
     "https://www.sos.ca.gov/elections/prior-elections/statewide-election-results/primary-election-june-2-2026/statement-vote",
   sosSovPrimary2026Pdf:

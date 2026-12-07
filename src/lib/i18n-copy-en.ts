@@ -160,14 +160,9 @@ export const en = {
         body: "I earned a bachelor’s degree in mathematics and computer science, joined the Latinx Leadership Program, and worked on startup projects.",
       },
       {
-        when: "June 2022",
-        title: "Provista and ViBE",
-        body: "I joined as a Business Systems Analyst and supported the requirements and testing work that led to ViBE’s October 2024 California certification.",
-      },
-      {
-        when: "2025–present",
-        title: "Nevada and Humboldt Counties",
-        body: "I support election staff and vote centers in Nevada and Humboldt Counties in parallel—requirements, testing, and urgent-issue coordination with engineering.",
+        when: "2022–present",
+        title: "Provista · Nevada and Humboldt Counties",
+        body: "I joined Provista as a Business Systems Analyst in June 2022, supported the requirements and testing work behind ViBE’s October 2024 California certification, and now work with election staff and vote centers in Nevada and Humboldt Counties on requirements, testing, and urgent-issue coordination.",
       },
     ],
   },
@@ -316,7 +311,7 @@ export const en = {
         },
         {
           name: "Humboldt County, California",
-          note: "The Board of Supervisors approved ViBE in March 2026. Humboldt’s June 2026 primary still ran on DFM. I supported county election officials and vote center staff in parallel with Nevada County for the November 2026 general election, when the state listed Humboldt on ProVista.",
+          note: "The Board of Supervisors approved ViBE in March 2026. I supported county election officials and vote center staff in parallel with Nevada County for the November 2026 general election, when the state listed Humboldt on ProVista.",
           linkLabel: "Humboldt County contract approval",
           href: sources.humboldtContract,
         },
@@ -340,12 +335,16 @@ export const en = {
     cta: "Read the full case study",
   },
   results: {
-    title: "Nevada County’s certified results",
+    title: "Certified results",
     body: "Nevada County certified its results on November 25, 2026. The county reported 54,485 ballots cast and 71% turnout among 76,687 registered voters. The total included 48,725 vote-by-mail ballots, 5,333 in-person ballots, and 427 conditional or provisional ballots.",
-    linkLabel: "Read the county’s certification announcement",
+    linkLabel: "Nevada County certification announcement",
     href: sources.countyCertification,
+    humboldtBody:
+      "Humboldt County’s official cumulative results for the same November 3, 2026 General Election report 54,808 ballots cast and 63.34% turnout among 86,533 registered voters. The Board accepted the certified canvass in December 2026.",
+    humboldtLinkLabel: "Humboldt final cumulative results (PDF)",
+    humboldtHref: sources.humboldtFinalCumulative,
     priorLead:
-      "In the prior two elections, the county reported ",
+      "In Nevada County’s prior two elections on ViBE, the county reported ",
     priorFirst: "51,723 ballots in the November 2025 special election",
     priorFirstHref: sources.special2025,
     priorJoin: " and ",
@@ -357,7 +356,7 @@ export const en = {
     title: "About me",
     paragraphs: [
       "I grew up in São Paulo, Brazil, and now live in Las Vegas, Nevada. I started out on a bilingual service desk, and I still like the part of the job where someone shows me what happens on their screen. It’s usually the fastest way to understand what needs to change.",
-      "Studying in the U.S. took a fair amount of figuring things out as I went. One thing I’d like to do is help other Brazilians find their own way to study abroad. I’d also like to start a company of my own someday.",
+      "Studying in the U.S. took a fair amount of figuring things out as I went. One thing I’d like to do is help other Brazilians find their own way to study abroad. I’m looking for teams where I can keep turning messy operational work into requirements and tests that hold up when the deadline is fixed.",
     ],
     principlesTitle: "How I work",
     principles: [
@@ -432,7 +431,7 @@ export const en = {
     humboldt: {
       name: "Humboldt County",
       summary:
-        "Board approved ViBE in March 2026. The June 2026 primary still ran on DFM. Humboldt’s first publicly listed ProVista election was the November 3, 2026 General Election.",
+        "Board approved ViBE in March 2026. Humboldt’s first publicly listed ProVista election was the November 3, 2026 General Election.",
       milestones: [
         {
           date: "Mar 24, 2026",
@@ -444,14 +443,13 @@ export const en = {
         {
           date: "Nov 3, 2026",
           title: "General Election on ProVista",
-          body: "For the November 3, 2026 general election, the state listed Humboldt County’s election management system as ProVista. I was a point of contact for vote centers and election officials alongside Nevada County. The Board accepted the certified canvass in December 2026.",
-          linkLabel: "County general election page",
-          href: sources.humboldtGeneral2026,
+          stat: "54,808 ballots",
+          body: "For the November 3, 2026 general election, the state listed Humboldt County’s election management system as ProVista. Official cumulative results report 54,808 ballots cast (63.34% of 86,533 registered). I was a point of contact for vote centers and election officials alongside Nevada County.",
+          linkLabel: "Final cumulative results (PDF)",
+          href: sources.humboldtFinalCumulative,
         },
       ],
     },
-    note:
-      "Humboldt’s June 2026 statewide primary still used DFM. The site treats Humboldt’s ViBE support as starting with the November 2026 General Election, after the March board approval.",
     sourcesLabel: "Public sources",
     sources: [
       { label: "Nevada County contract approval", href: sources.nevadaContract },
@@ -460,6 +458,8 @@ export const en = {
       { label: "Voting technologies list · Jun 2, 2026 primary (PDF)", href: sources.votingTechListPrimary2026 },
       { label: "Voting technologies list · Nov 3, 2026 general (PDF)", href: sources.votingTechList },
       { label: "Humboldt Nov 2026 general election page", href: sources.humboldtGeneral2026 },
+      { label: "Humboldt final cumulative results (PDF)", href: sources.humboldtFinalCumulative },
+      { label: "Humboldt certificate of results (PDF)", href: sources.humboldtCertificateOfResults },
       { label: "Humboldt Nov 2026 general certification agenda", href: sources.humboldtGeneralCert },
       { label: "Provista ViBE product page", href: sources.provistaVibe },
     ],
@@ -515,7 +515,7 @@ export const en = {
       },
       {
         term: "County outcomes",
-        detail: "Nevada County certified on November 25 with 54,485 ballots cast; Humboldt County accepted its certified canvass in December 2026",
+        detail: "Nevada County certified 54,485 ballots; Humboldt County’s official count reports 54,808 ballots cast",
       },
     ],
     sampleLink: "View the requirements sample",
@@ -536,7 +536,7 @@ export const en = {
       },
       {
         title: "Nevada County certified its results on November 25",
-        body: "Nevada County reported 54,485 ballots cast and certified its results ahead of the December 3 county certification deadline. Humboldt County’s Board accepted the certified canvass for the same statewide election in December 2026.",
+        body: "Nevada County reported 54,485 ballots cast and certified its results ahead of the December 3 county certification deadline. Humboldt County’s official cumulative results report 54,808 ballots cast for the same statewide election.",
       },
       {
         title: "How I decide what to check first",
@@ -584,6 +584,7 @@ export const en = {
       { label: "California general election calendar", href: sources.generalElectionCalendar },
       { label: "Voting technologies list · Nov 3, 2026 general (PDF)", href: sources.votingTechList },
       { label: "Humboldt County contract approval", href: sources.humboldtContract },
+      { label: "Humboldt final cumulative results (PDF)", href: sources.humboldtFinalCumulative },
       { label: "Humboldt Nov 2026 general certification agenda", href: sources.humboldtGeneralCert },
       { label: "Provista ViBE product page", href: sources.provistaVibe },
     ],
