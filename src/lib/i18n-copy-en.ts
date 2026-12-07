@@ -8,9 +8,9 @@ export const en = {
         "Business Systems Analyst based in Las Vegas, NV, USA. At Provista, I write requirements and support testing for ViBE election software.",
     },
     caseStudy: {
-      title: "Nevada County’s 2026 General Election | Caike Campana",
+      title: "Nevada and Humboldt Counties · 2026 General Election | Caike Campana",
       description:
-        "How I helped Nevada County, California, prepare for its 2026 General Election and supported election staff using ViBE.",
+        "How I supported Nevada and Humboldt Counties, California, as a ViBE point of contact through the November 3, 2026 General Election.",
     },
     resume: {
       title: "Caike Campana | Business Systems Analyst Résumé",
@@ -64,9 +64,9 @@ export const en = {
     items: [
       {
         tag: "Election operations · 2026",
-        title: "Supporting Nevada County’s General Election",
+        title: "Supporting Nevada and Humboldt Counties’ General Election",
         summary:
-          "I helped county staff prepare for Election Day and worked with engineering on urgent software issues while vote centers were open.",
+          "I was a point of contact for both counties on Election Day and worked with engineering on urgent software issues while vote centers were open.",
         href: "/en/work/nevada-county-2026/",
       },
       {
@@ -316,7 +316,7 @@ export const en = {
         },
         {
           name: "Humboldt County, California",
-          note: "The Board of Supervisors approved ViBE in March 2026. I work with county election officials and vote center staff on requirements, testing, and support in parallel with Nevada County. By the November 2026 general election, the state listed Humboldt County on ProVista.",
+          note: "The Board of Supervisors approved ViBE in March 2026. Humboldt’s June 2026 primary still ran on DFM. I supported county election officials and vote center staff in parallel with Nevada County for the November 2026 general election, when the state listed Humboldt on ProVista.",
           linkLabel: "Humboldt County contract approval",
           href: sources.humboldtContract,
         },
@@ -331,10 +331,10 @@ export const en = {
     },
   },
   nevada: {
-    title: "Supporting Nevada County’s 2026 General Election",
+    title: "Supporting Nevada and Humboldt Counties’ 2026 General Election",
     paragraphs: [
-      "On November 3, 2026, I supported Nevada County, California, as its Provista point of contact for ViBE. In the months before Election Day, I checked the software setup against the county’s calendar and worked through requirements with election staff and engineers. When the vote centers were open, I helped triage issues and coordinate the technical response.",
-      "The timeline shows the county’s election milestones and the software work they called for, from candidate filing through the final count.",
+      "On November 3, 2026, I supported Nevada and Humboldt Counties, California, as a Provista point of contact for ViBE. In the months before Election Day, I checked software setup against published calendars and worked through requirements with election staff and engineers. When the vote centers were open, I helped triage issues and coordinate the technical response for both counties.",
+      "The Nevada County timeline below shows that county’s election milestones and the software work they called for. The parallel county timeline above places Humboldt’s General Election start beside Nevada’s longer ViBE run.",
     ],
     role: "Business Systems Analyst · Provista Software Corporation · ViBE",
     cta: "Read the full case study",
@@ -390,7 +390,7 @@ export const en = {
   parallelCounties: {
     title: "Two counties, one stretch of calendar",
     intro:
-      "While Nevada County ran three statewide elections on ViBE across twelve months, Humboldt County moved onto the same platform. I was a point of contact for vote centers and election officials in both counties.",
+      "Nevada County had already run ViBE through two statewide elections before November 2026. Humboldt County’s Board approved ViBE in March 2026 and first appeared on ProVista for the November 3 General Election. I was a point of contact for vote centers and election officials in both counties during that cycle.",
     nevada: {
       name: "Nevada County",
       summary:
@@ -413,7 +413,7 @@ export const en = {
         },
         {
           date: "Jun 2, 2026",
-          title: "Statewide primary",
+          title: "Statewide primary on ViBE",
           stat: "43,469 ballots",
           body: "Nevada County reported 43,469 ballots cast in the June 2026 primary and certified results on June 25.",
           linkLabel: "County primary results",
@@ -423,7 +423,7 @@ export const en = {
           date: "Nov 3, 2026",
           title: "General Election",
           stat: "54,485 ballots",
-          body: "Nevada County certified 54,485 ballots cast and 71% turnout among 76,687 registered voters on November 25, ahead of the December 3 deadline.",
+          body: "Nevada County certified 54,485 ballots cast and 71% turnout among 76,687 registered voters on November 25, ahead of the December 3 deadline. I supported county staff in parallel with Humboldt County.",
           linkLabel: "County certification announcement",
           href: sources.countyCertification,
         },
@@ -432,34 +432,26 @@ export const en = {
     humboldt: {
       name: "Humboldt County",
       summary:
-        "Board approved ViBE in March 2026. I support election officials and vote center staff in parallel with Nevada County.",
+        "Board approved ViBE in March 2026. The June 2026 primary still ran on DFM. Humboldt’s first publicly listed ProVista election was the November 3, 2026 General Election.",
       milestones: [
         {
           date: "Mar 24, 2026",
           title: "Board approved ViBE",
-          body: "Humboldt County’s Board of Supervisors approved the Provista ViBE agreement, moving the county’s election information management system from DFM and Associates.",
+          body: "Humboldt County’s Board of Supervisors approved the Provista ViBE agreement, beginning the move from DFM and Associates. This is preparation, not a go-live claim.",
           linkLabel: "Humboldt County contract approval",
           href: sources.humboldtContract,
         },
         {
-          date: "Jun 2, 2026",
-          title: "Statewide primary",
-          stat: "40,461 ballots",
-          body: "Humboldt County ran the June 2, 2026 statewide primary (gubernatorial). The California Statement of Vote reports 40,461 ballots cast (47.42% of 85,320 registered). The state’s June 2026 voting-technologies list still showed Humboldt’s EMS as DFM.",
-          linkLabel: "County primary election page",
-          href: sources.humboldtPrimary2026,
-        },
-        {
           date: "Nov 3, 2026",
           title: "General Election on ProVista",
-          body: "For the November 3, 2026 general election, the state listed Humboldt County’s election management system as ProVista. The Board accepted the certified canvass in December 2026. I continued as a point of contact for vote centers and election officials alongside Nevada County.",
+          body: "For the November 3, 2026 general election, the state listed Humboldt County’s election management system as ProVista. I was a point of contact for vote centers and election officials alongside Nevada County. The Board accepted the certified canvass in December 2026.",
           linkLabel: "County general election page",
           href: sources.humboldtGeneral2026,
         },
       ],
     },
     note:
-      "I supported Humboldt County election staff around the June 2026 primary and through the November 2026 general election. No public document names which system ran Humboldt’s primary; the state’s June 2026 voting-technologies list still showed DFM, and the November list shows ProVista.",
+      "Humboldt’s June 2026 statewide primary still used DFM. The site treats Humboldt’s ViBE support as starting with the November 2026 General Election, after the March board approval.",
     sourcesLabel: "Public sources",
     sources: [
       { label: "Nevada County contract approval", href: sources.nevadaContract },
@@ -467,9 +459,6 @@ export const en = {
       { label: "Voting technologies list · Nov 4, 2025 special (PDF)", href: sources.votingTechList2025 },
       { label: "Voting technologies list · Jun 2, 2026 primary (PDF)", href: sources.votingTechListPrimary2026 },
       { label: "Voting technologies list · Nov 3, 2026 general (PDF)", href: sources.votingTechList },
-      { label: "California Statement of Vote · Jun 2, 2026 primary", href: sources.sosSovPrimary2026 },
-      { label: "California Statement of Vote combo PDF · Jun 2, 2026 primary", href: sources.sosSovPrimary2026Pdf },
-      { label: "Humboldt primary canvass acceptance (PDF)", href: sources.humboldtPrimaryCanvass },
       { label: "Humboldt Nov 2026 general election page", href: sources.humboldtGeneral2026 },
       { label: "Humboldt Nov 2026 general certification agenda", href: sources.humboldtGeneralCert },
       { label: "Provista ViBE product page", href: sources.provistaVibe },
@@ -498,23 +487,23 @@ export const en = {
   caseStudy: {
     back: "Back to portfolio",
     eyebrow: "Case study",
-    title: "Supporting Nevada County’s 2026 General Election",
+    title: "Supporting Nevada and Humboldt Counties’ 2026 General Election",
     role: "Business Systems Analyst · Provista Software Corporation · ViBE",
     note: "This case study uses public election milestones and describes my work at a high level. Client operations are confidential.",
-    lead: "I helped Nevada County, California, prepare its election software for the November 3, 2026 General Election and was a point of contact for county staff on Election Day.",
+    lead: "I helped Nevada and Humboldt Counties, California, prepare for the November 3, 2026 General Election and was a point of contact for both counties’ election staff on Election Day.",
     glanceTitle: "Project at a glance",
     glance: [
       {
         term: "Project",
-        detail: "November 3, 2026 General Election in Nevada County, California",
+        detail: "November 3, 2026 General Election — Nevada and Humboldt Counties, California",
       },
       {
         term: "My role",
-        detail: "Business Systems Analyst at Provista and a county point of contact for ViBE",
+        detail: "Business Systems Analyst at Provista and a point of contact for ViBE in both counties",
       },
       {
         term: "Who I worked with",
-        detail: "County election officials, vote center staff, and Provista engineers",
+        detail: "Election officials and vote center staff in Nevada and Humboldt Counties, plus Provista engineers",
       },
       {
         term: "Main constraint",
@@ -522,11 +511,11 @@ export const en = {
       },
       {
         term: "My work",
-        detail: "Reviewed ViBE setup against the public calendar, flagged requirement gaps, and coordinated urgent software issues",
+        detail: "Reviewed ViBE setup against public calendars, flagged requirement gaps, and coordinated urgent software issues for both counties",
       },
       {
-        term: "County outcome",
-        detail: "The county certified its results on November 25 and reported 54,485 ballots cast",
+        term: "County outcomes",
+        detail: "Nevada County certified on November 25 with 54,485 ballots cast; Humboldt County accepted its certified canvass in December 2026",
       },
     ],
     sampleLink: "View the requirements sample",
@@ -534,8 +523,8 @@ export const en = {
     beatsTitle: "How I supported the election",
     beats: [
       {
-        title: "Three elections in a year",
-        body: "The November 2026 general election followed the November 2025 special election and the June 2026 primary. Across those elections, county staff used ViBE for work that included voter records, ballots, and vote center operations.",
+        title: "Two counties on the same Election Day",
+        body: "Nevada County was already on its third statewide ViBE election in twelve months. Humboldt County’s Board had approved ViBE in March 2026, and the November General Election was its first publicly listed ProVista cycle. I was a point of contact for vote centers and election officials in both counties.",
       },
       {
         title: "What staff needed from the software",
@@ -543,15 +532,15 @@ export const en = {
       },
       {
         title: "My role before and during Election Day",
-        body: "Before filing opened, I reviewed ViBE’s setup against the published calendar and flagged gaps in the requirements. During voting, I took questions from county officials and vote center staff, clarified what the software should do, and coordinated urgent issues with engineering.",
+        body: "Before filing opened, I reviewed ViBE’s setup against published calendars and flagged gaps in the requirements. During voting, I took questions from county officials and vote center staff in Nevada and Humboldt Counties, clarified what the software should do, and coordinated urgent issues with engineering.",
       },
       {
-        title: "The county certified its results on November 25",
-        body: "Nevada County reported 54,485 ballots cast and certified its results ahead of the December 3 county certification deadline.",
+        title: "Nevada County certified its results on November 25",
+        body: "Nevada County reported 54,485 ballots cast and certified its results ahead of the December 3 county certification deadline. Humboldt County’s Board accepted the certified canvass for the same statewide election in December 2026.",
       },
       {
         title: "How I decide what to check first",
-        body: "I start with the county’s next deadline and the task staff need to complete by then. Before candidate filing opened, that meant checking ViBE’s setup against the calendar and flagging gaps. Questions from county staff during the election help me decide which scenarios to test earlier next time.",
+        body: "I start with the next statutory deadline and the task staff need to complete by then. Before candidate filing opened, that meant checking ViBE’s setup against the calendar and flagging gaps. Questions from county staff during the election help me decide which scenarios to test earlier next time.",
       },
     ],
     sample: {
@@ -620,7 +609,7 @@ export const en = {
         bullets: [
           "Coordinated a Scrum team during ViBE’s October 2024 California certification effort and supported user acceptance testing with Nevada County and the California Secretary of State.",
           "Worked with a traceability matrix covering more than 1,000 requirements. Linked requirements to test cases and wrote acceptance criteria and use cases for engineering and QA.",
-          "Serve as a point of contact for vote center staff and election officials in Nevada and Humboldt Counties. Coordinated urgent software issues with engineering during Nevada County’s November 2026 General Election.",
+          "Serve as a point of contact for vote center staff and election officials in Nevada and Humboldt Counties. Coordinated urgent software issues with engineering during both counties’ November 2026 General Election.",
           "Define and test workflows for petitions, candidate filing, and ballots, including provisional ballots and conditional voter registration.",
           "Support Merced County’s implementation of ViBE.",
         ],
@@ -688,10 +677,10 @@ export const en = {
       },
     ],
     selectedWorkTitle: "Selected work",
-    selectedWorkHeading: "Nevada County, California · 2026 General Election",
+    selectedWorkHeading: "Nevada and Humboldt Counties · 2026 General Election",
     selectedWorkHref: "/en/work/nevada-county-2026/",
     selectedWorkBody:
-      "A case study and interactive timeline showing how I helped prepare ViBE for the 2026 General Election and supported county staff on Election Day.",
+      "A case study and interactive timeline showing how I supported both counties as a ViBE point of contact through the 2026 General Election.",
     sampleLink: "View the requirements sample",
     sampleHref: "/en/work/nevada-county-2026/#requirements-sample",
   },
