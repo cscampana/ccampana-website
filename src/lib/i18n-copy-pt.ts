@@ -305,7 +305,7 @@ export const pt = {
             sourceHref: "",
           },
         ],
-        photoCaption: "Nova York · 2024",
+        photoCaption: "Miami · 2021",
       },
       takeaway:
         "Meu ofício é o espaço entre o que o município precisa, o que o estado certifica e o que os engenheiros constroem, e fazer dos três uma só frase. Ganhei a confiança de ser a pessoa para quem os municípios ligam ficando para o teste.",
@@ -433,7 +433,7 @@ export const pt = {
     title: "Contato",
     body: "Saí de um service desk no Brasil para software eleitoral na Califórnia, e gosto de trabalhar com quem se importa em acertar os detalhes. Se você constrói civic tech, organiza eleições ou contrata para produto ou sistemas de negócio, quero saber o que você está tentando tornar confiável. O LinkedIn é melhor para apresentações; o e-mail para mensagens diretas. Respondo em inglês ou português.",
     signoff: "Faça claro. Faça testável. Faça aguentar o Dia da Eleição.",
-    photoCaption: "Las Vegas · 2026",
+    photoCaption: "Las Vegas · 2025",
   },
   caseStudy: {
     eyebrow: "Case study",
