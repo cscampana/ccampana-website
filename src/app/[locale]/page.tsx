@@ -138,7 +138,7 @@ export default async function HomePage({
                   alt={dict.hero.portraitAlt}
                   fill
                   priority
-                  className="object-cover object-[50%_30%]"
+                  className="object-cover object-[50%_22%]"
                   sizes="(max-width: 1024px) 80vw, 36vw"
                 />
               </div>
@@ -411,7 +411,7 @@ export default async function HomePage({
                   <div className="relative aspect-[4/5] overflow-hidden rounded-2xl">
                     <Image
                       src="/photos/provista-now.jpg"
-                      alt="Caike Campana smiling in a colorful shirt above the New York skyline"
+                      alt="Caike Campana in a navy patterned shirt in front of a colorful street mural"
                       fill
                       className="object-cover object-[50%_25%]"
                       sizes="(max-width: 768px) 70vw, 15rem"
@@ -615,7 +615,7 @@ export default async function HomePage({
               <div className="relative aspect-[5/6] overflow-hidden rounded-3xl border border-border">
                 <Image
                   src="/photos/contact-warm.jpg"
-                  alt="Caike Campana smiling at a rooftop table at dusk in Las Vegas"
+                  alt="Caike Campana smiling in a blue patterned shirt with sunglasses on his head"
                   fill
                   className="object-cover object-[50%_20%]"
                   sizes="(max-width: 768px) 60vw, 17rem"

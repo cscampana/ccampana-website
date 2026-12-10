@@ -106,7 +106,14 @@ export function TimelineScrubber({
     return () => root.removeEventListener("keydown", onKey);
   }, [nudge]);
 
-  const progress = index / Math.max(1, timelineNodes.length - 1);
+  const lastIndex = Math.max(1, timelineNodes.length - 1);
+  const progress = index / lastIndex;
+  const electionDayIndex = featuredIndex >= 0 ? featuredIndex : timelineNodes.findIndex((n) => n.offset === 0);
+  const scaleMarks = [
+    { label: "E-120", at: 0 },
+    { label: "E-0", at: Math.max(0, electionDayIndex) / lastIndex },
+    { label: "E+30", at: 1 },
+  ];
   const DateHeading = dict.heading ? "h3" : "h2";
   const FieldHeading = dict.heading ? "h4" : "h3";
   const announcement = `${formatOffset(node.offset)} · ${formatDisplayDate(node.date, locale)} · ${dict.phases[node.phase]}`;
@@ -226,10 +233,25 @@ export function TimelineScrubber({
           />
         </div>
 
-        <div className="mt-2 flex justify-between font-mono text-[11px] text-muted-foreground">
-          <span>E-120</span>
-          <span>E-0</span>
-          <span>E+30</span>
+        <div className="relative mt-2 h-4 font-mono text-[11px] text-muted-foreground" aria-hidden>
+          {scaleMarks.map((mark) => (
+            <span
+              key={mark.label}
+              className={cn(
+                "absolute top-0",
+                mark.at <= 0 && "left-0",
+                mark.at >= 1 && "right-0",
+                mark.at > 0 && mark.at < 1 && "-translate-x-1/2"
+              )}
+              style={
+                mark.at > 0 && mark.at < 1
+                  ? { left: `${mark.at * 100}%` }
+                  : undefined
+              }
+            >
+              {mark.label}
+            </span>
+          ))}
         </div>
 
         <div

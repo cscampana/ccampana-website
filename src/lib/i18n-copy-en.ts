@@ -322,7 +322,7 @@ export const en = {
           href: "",
         },
       ],
-      photoCaption: "New York · 2024",
+      photoCaption: "Miami · 2021",
     },
   },
   nevada: {
@@ -384,7 +384,7 @@ export const en = {
     email: "Email me",
     linkedin: "Connect on LinkedIn",
     resume: "View my résumé",
-    photoCaption: "Las Vegas · 2026",
+    photoCaption: "Las Vegas · 2025",
   },
   parallelCounties: {
     title: "Two counties, one stretch of calendar",
