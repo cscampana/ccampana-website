@@ -138,7 +138,7 @@ export default async function HomePage({
                   alt={dict.hero.portraitAlt}
                   fill
                   priority
-                  className="object-cover object-[50%_30%]"
+                  className="object-cover object-[50%_22%]"
                   sizes="(max-width: 1024px) 80vw, 36vw"
                 />
               </div>
