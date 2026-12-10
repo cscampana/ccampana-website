@@ -127,9 +127,9 @@ export default async function HomePage({
               </p>
             </div>
 
-            <div className="animate-fade-up-delay relative mx-auto w-full max-w-[19rem] pb-10 sm:max-w-sm lg:max-w-none">
+            <div className="animate-fade-up-delay relative mx-auto w-full max-w-[19rem] sm:max-w-sm lg:max-w-none">
               <div
-                className="absolute -inset-3 -rotate-2 rounded-[2.25rem] bg-gradient-to-br from-primary/50 via-primary/20 to-accent/25 blur-[2px]"
+                className="absolute -inset-3 -rotate-3 rounded-[2.25rem] bg-gradient-to-br from-primary/60 via-primary/25 to-accent/30 blur-[2px]"
                 aria-hidden
               />
               <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border border-foreground/15 shadow-[0_30px_80px_-30px_hsl(var(--hero-overlay)/0.9)]">
@@ -138,11 +138,11 @@ export default async function HomePage({
                   alt={dict.hero.portraitAlt}
                   fill
                   priority
-                  className="object-cover object-[50%_18%]"
+                  className="object-cover object-[50%_30%]"
                   sizes="(max-width: 1024px) 80vw, 36vw"
                 />
               </div>
-              <p className="absolute left-4 right-4 top-full z-10 mt-3 rounded-full border border-border bg-card/95 px-4 py-2.5 text-center text-xs font-medium text-foreground shadow-lg backdrop-blur sm:left-6 sm:right-auto sm:text-left">
+              <p className="absolute -bottom-4 left-4 right-4 rounded-full border border-border bg-card/95 px-4 py-2.5 text-center text-xs font-medium text-foreground shadow-lg backdrop-blur sm:left-6 sm:right-auto sm:text-left">
                 {dict.hero.portraitChip}
               </p>
             </div>
