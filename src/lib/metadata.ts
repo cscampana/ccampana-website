@@ -1,6 +1,22 @@
 import type { Metadata } from "next";
 
-const OG_IMAGE = "/photos/avatar-og.jpg";
+export const OG_PORTFOLIO_IMAGE = {
+  url: "/photos/og-portfolio.png",
+  width: 1200,
+  height: 627,
+};
+
+export const OG_NEVADA_COUNTY_2026_IMAGE = {
+  url: "/photos/og-nevada-county-2026.png",
+  width: 1200,
+  height: 627,
+};
+
+type SocialImage = {
+  url: string;
+  width: number;
+  height: number;
+};
 
 export function alternatesFor(path: string) {
   return {
@@ -15,7 +31,11 @@ export function ptAlternates(path: string) {
 
 export function enMetadata(
   canonical: string,
-  { title, description }: { title: string; description: string }
+  {
+    title,
+    description,
+    image = OG_PORTFOLIO_IMAGE,
+  }: { title: string; description: string; image?: SocialImage }
 ): Metadata {
   const path = canonical.replace(/^\/en/, "");
   return {
@@ -31,13 +51,13 @@ export function enMetadata(
       description,
       locale: "en_US",
       url: canonical,
-      images: [OG_IMAGE],
+      images: [image],
     },
     twitter: {
       card: "summary_large_image",
       title,
       description,
-      images: [OG_IMAGE],
+      images: [image],
     },
   };
 }
