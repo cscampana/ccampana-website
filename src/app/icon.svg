@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Caike Campana">
+  <rect width="32" height="32" rx="7" fill="#121820"/>
+  <path
+    d="M22.4 11.1c-.9-1.6-2.6-2.6-4.7-2.6-3.4 0-5.9 2.6-5.9 7.5s2.5 7.5 5.9 7.5c2.1 0 3.8-1 4.7-2.6"
+    fill="none"
+    stroke="#f5c044"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+  <circle cx="23.2" cy="23.4" r="2.1" fill="#2ec4d6"/>
+</svg>
