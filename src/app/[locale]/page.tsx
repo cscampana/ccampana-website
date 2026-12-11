@@ -8,7 +8,7 @@ import { Reveal, HoverReveal } from "@/components/reveal";
 import { TimelineScrubber } from "@/components/timeline-scrubber";
 import { Button } from "@/components/ui/button";
 import { EnglishHome } from "@/components/en/home";
-import { enMetadata, ptAlternates } from "@/lib/metadata";
+import { enMetadata, OG_PORTFOLIO_IMAGE, ptAlternates } from "@/lib/metadata";
 import { en, getDictionary, isLocale, type Locale } from "@/lib/i18n";
 import { EMAIL, LINKEDIN } from "@/lib/sources";
 
@@ -28,7 +28,13 @@ export async function generateMetadata({
       title: dict.meta.ogTitle,
       description: dict.meta.description,
       locale: "pt_BR",
-      images: ["/photos/avatar-og.jpg"],
+      images: [OG_PORTFOLIO_IMAGE],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: dict.meta.ogTitle,
+      description: dict.meta.description,
+      images: [OG_PORTFOLIO_IMAGE],
     },
     alternates: ptAlternates("/"),
   };

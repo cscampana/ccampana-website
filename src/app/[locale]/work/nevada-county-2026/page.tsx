@@ -5,7 +5,11 @@ import { SiteHeader } from "@/components/site-header";
 import { TimelineScrubber } from "@/components/timeline-scrubber";
 import { Button } from "@/components/ui/button";
 import { EnglishCaseStudy } from "@/components/en/case-study";
-import { enMetadata, ptAlternates } from "@/lib/metadata";
+import {
+  enMetadata,
+  OG_NEVADA_COUNTY_2026_IMAGE,
+  ptAlternates,
+} from "@/lib/metadata";
 import { en, getDictionary, isLocale, type Locale } from "@/lib/i18n";
 
 export async function generateMetadata({
@@ -16,12 +20,31 @@ export async function generateMetadata({
   const { locale: raw } = await params;
   if (!isLocale(raw)) return {};
   if (raw === "en")
-    return enMetadata("/en/work/nevada-county-2026/", en.meta.caseStudy);
+    return enMetadata("/en/work/nevada-county-2026/", {
+      ...en.meta.caseStudy,
+      image: OG_NEVADA_COUNTY_2026_IMAGE,
+    });
   const dict = getDictionary(raw);
+  const title = `${dict.caseStudy.title} · Caike Campana`;
+  const description = `${dict.caseStudy.dek} ${dict.caseStudy.nda}`;
   return {
-    title: `${dict.caseStudy.title} · Caike Campana`,
-    description: `${dict.caseStudy.dek} ${dict.caseStudy.nda}`,
+    title,
+    description,
     alternates: ptAlternates("/work/nevada-county-2026/"),
+    openGraph: {
+      type: "website",
+      title,
+      description,
+      locale: "pt_BR",
+      url: "/pt/work/nevada-county-2026/",
+      images: [OG_NEVADA_COUNTY_2026_IMAGE],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: [OG_NEVADA_COUNTY_2026_IMAGE],
+    },
   };
 }
 

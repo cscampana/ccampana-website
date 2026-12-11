@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Manrope, Syne, IBM_Plex_Mono } from "next/font/google";
+import { OG_PORTFOLIO_IMAGE } from "@/lib/metadata";
 import "./globals.css";
 
 const display = Syne({
@@ -20,16 +21,23 @@ const mono = IBM_Plex_Mono({
   weight: ["400", "500"],
 });
 
+const description =
+  "Bilingual Business Systems Analyst, 4.5 years on Provista’s ViBE election software: California certification support and Nevada County’s 2026 General Election.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://ccampana.dev"),
   title: "Caike Campana",
-  description:
-    "Bilingual Business Systems Analyst, 4.5 years on Provista’s ViBE election software: California certification support and Nevada County’s 2026 General Election.",
+  description,
   openGraph: {
     title: "Caike Campana · Election software, made dependable",
-    description:
-      "Bilingual Business Systems Analyst, 4.5 years on Provista’s ViBE election software: California certification support and Nevada County’s 2026 General Election.",
-    images: ["/photos/avatar-og.jpg"],
+    description,
+    images: [OG_PORTFOLIO_IMAGE],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Caike Campana · Election software, made dependable",
+    description,
+    images: [OG_PORTFOLIO_IMAGE],
   },
 };
 
