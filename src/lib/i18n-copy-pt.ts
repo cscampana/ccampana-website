@@ -73,6 +73,9 @@ export const pt = {
       "Azure DevOps",
       "Python",
       "Tableau",
+      "Engenharia de prompts",
+      "Claude",
+      "Everything Claude Code (ECC)",
       "Conhecimento eleitoral",
       "Gestão de TI",
       "Certificado ITIL V3 2011",
@@ -341,8 +344,8 @@ export const pt = {
         role: "Business Systems Analyst",
         org: "Provista Software Corporation",
         detail:
-          "Software de gestão eleitoral ViBE. Apoio a todas as fases da certificação da ViBE pelo Secretário de Estado da Califórnia (out. 2024): rastreabilidade de requisitos com 1000+ requisitos, critérios de aceite e casos de uso, e UAT com municípios e o Secretário de Estado. Suporte à equipe SCRUM; SME em Petitions, Candidates e Ballots (Provisional & Conditional Voter Registration). Ponto de contato dos vote centers e das autoridades eleitorais de Nevada County, CA e Humboldt County, CA; suporte crítico no Dia da Eleição Geral 2026 de Nevada County; coordenei um time Scrum durante a certificação com Nevada County e, em 2025–2026, fui o ponto de contato eleitoral para coordenação de problemas críticos com o time de desenvolvimento; também apoio Merced County, CA, novo cliente ViBE em implementação.",
-        tags: ["ViBE", "Certificação CA SoS", "SCRUM", "UAT", "Azure DevOps", "SQL"],
+          "Software de gestão eleitoral ViBE. Apoio a todas as fases da certificação da ViBE pelo Secretário de Estado da Califórnia (out. 2024): rastreabilidade de requisitos com 1000+ requisitos, critérios de aceite e casos de uso, e UAT com municípios e o Secretário de Estado. Suporte à equipe SCRUM; SME em Petitions, Candidates e Ballots (Provisional & Conditional Voter Registration). Ponto de contato dos vote centers e das autoridades eleitorais de Nevada County, CA e Humboldt County, CA; suporte crítico no Dia da Eleição Geral 2026 de Nevada County; coordenei um time Scrum durante a certificação com Nevada County e, em 2025–2026, fui o ponto de contato eleitoral para coordenação de problemas críticos com o time de desenvolvimento; também apoio Merced County, CA, novo cliente ViBE em implementação. Liderei a transição da equipe para o framework de agentes Everything Claude Code (ECC), levando o SDLC do ViBE da documentação manual para entregas assistidas por IA e acelerando de forma perceptível o ritmo de desenvolvimento. Crio e refino arquivos Intent.md e Spec.md com o Claude para automatizar critérios de aceite, requisitos de teste e testes, revisando cada rodada contra os requisitos de negócio e dos condados.",
+        tags: ["ViBE", "Certificação CA SoS", "SCRUM", "UAT", "Azure DevOps", "SQL", "Claude", "ECC"],
       },
       {
         period: "2021 — 2022",
