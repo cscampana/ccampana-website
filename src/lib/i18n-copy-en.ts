@@ -120,6 +120,9 @@ export const en = {
       "Azure DevOps",
       "Python",
       "Tableau",
+      "Prompt engineering",
+      "Claude",
+      "Everything Claude Code (ECC) agent framework",
       "Election operations",
       "IT service management",
       "ITIL v3 (2011)",
@@ -240,6 +243,10 @@ export const en = {
       {
         title: "Petitions, candidate filing, and ballots",
         body: "I help define and test how ViBE handles petitions, candidate filing, mail ballots, provisional ballots, and same-day registration.",
+      },
+      {
+        title: "AI-assisted delivery with Claude and ECC",
+        body: "Led the team’s transition to the Everything Claude Code (ECC) agent framework, moving ViBE’s SDLC from manual documentation to AI-assisted delivery and noticeably speeding up development turnaround. I build and refine Intent.md and Spec.md files with Claude to automate acceptance criteria, test requirements, and testing, reviewing each round against business and county requirements.",
       },
     ],
     certification: {
@@ -613,6 +620,8 @@ export const en = {
           "Serve as a point of contact for vote center staff and election officials in Nevada and Humboldt Counties. Coordinated urgent software issues with engineering during both counties’ November 2026 General Election.",
           "Define and test workflows for petitions, candidate filing, and ballots, including provisional ballots and conditional voter registration.",
           "Support Merced County’s implementation of ViBE.",
+          "Led the team’s transition to the Everything Claude Code (ECC) agent framework, moving ViBE’s SDLC from manual documentation to AI-assisted delivery and noticeably speeding up development turnaround.",
+          "Build and refine Intent.md and Spec.md files with Claude to automate acceptance criteria, test requirements, and testing, reviewing each round against business and county requirements.",
         ],
         tags: [
           "Requirements traceability",
@@ -620,6 +629,8 @@ export const en = {
           "Scrum",
           "Azure DevOps",
           "SQL",
+          "Claude",
+          "ECC agent framework",
         ],
       },
       {
